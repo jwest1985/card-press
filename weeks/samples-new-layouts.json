@@ -1,0 +1,92 @@
+{
+ "week": "samples-new-layouts",
+ "approved": false,
+ "note": "Samples of the 3 new layouts, not scheduled.",
+ "pins": [
+  {
+   "id": "s1",
+   "design": {
+    "style": "myth",
+    "myth": "Pretty pins\nget found",
+    "fact": "KEYWORDS\nGET PINS\nFOUND",
+    "top_bg": "#EDE6DA",
+    "top_ink": "#2B1D16",
+    "strike": "#C4552B",
+    "bottom_bg": "#1E2E4F",
+    "bottom_ink": "#FFFFFF",
+    "myth_pill_bg": "#2B1D16",
+    "myth_pill_ink": "#EDE6DA",
+    "fact_pill_bg": "#F2C94C",
+    "fact_pill_ink": "#1E2E4F",
+    "handle_ink": "#F2C94C"
+   },
+   "title": "Pinterest SEO: Keywords Get Pins Found, Not Looks | Keyword Tracker",
+   "description": "Pins need keywords people search to get found. Pinterest SEO works like a search engine: your pin shows up when its title, description and board match what people type. The Pinterest Keyword Tracker helps you find real searches, check how many people search each one, scores them for you, and tracks the clicks from every pin. Excel file that also opens in Google Sheets, with an 11-page quick-start guide.",
+   "alt": "Two-part pin. Top: \"Pretty pins get found\" crossed out under a MYTH label. Bottom: \"Keywords get pins found\" in big white letters under a FACT label.",
+   "link": "https://payhip.com/b/EKT5B",
+   "board": "Pinterest SEO",
+   "keywords": [
+    "pinterest seo"
+   ],
+   "when": "2026-12-08 09:10"
+  },
+  {
+   "id": "s2",
+   "design": {
+    "style": "steps",
+    "head": "NEW TO\nPINTEREST?",
+    "steps": [
+     "Switch to a free\nbusiness account",
+     "Find keywords\npeople search",
+     "Build boards\naround them"
+    ],
+    "foot": "Free 5-step setup checklist",
+    "bg": "#F6E3C7",
+    "ink": "#5A2A18",
+    "num_bg": "#2F6F6A",
+    "num_ink": "#FFFFFF",
+    "step_ink": "#2B1D16",
+    "foot_ink": "#8E3F22",
+    "handle_ink": "#5A2A18"
+   },
+   "title": "Pinterest for Business: Where to Start | Free Setup Checklist",
+   "description": "New to Pinterest? Use this free setup checklist. It takes you through 5 sections, one box at a time: switch to a free business account and claim your website, find keywords people search, build 5 to 8 boards, make pins that get found, and keep a steady pinning routine. Get Pinterest for business set up the right way. Comes as a 3-page desktop PDF and a 6-page phone version.",
+   "alt": "Cream pin titled \"New to Pinterest?\" with three numbered steps: switch to a free business account, find keywords people search, build boards around them. Footer: free 5-step setup checklist.",
+   "link": "https://payhip.com/b/PBudZ",
+   "board": "Pinterest for Business",
+   "keywords": [
+    "pinterest for business"
+   ],
+   "when": "2026-12-08 14:35"
+  },
+  {
+   "id": "s3",
+   "design": {
+    "style": "ba",
+    "head": "TINY TEXT?\nNOBODY READS IT",
+    "after_text": "BIG\nCLEAR\nWORDS",
+    "sub": "25 Canva pin templates",
+    "bg": "#DCE8F2",
+    "ink": "#1E2E4F",
+    "before_card": "#FFFFFF",
+    "before_lines": "#9AA6B5",
+    "after_card": "#1E2E4F",
+    "after_ink": "#F2C94C",
+    "pill_bg": "#1E2E4F",
+    "pill_ink": "#FFFFFF",
+    "sub_ink": "#1E2E4F",
+    "handle_ink": "#1E2E4F"
+   },
+   "title": "Pinterest Pin Design Before & After | 25 Canva Templates With Big Text",
+   "description": "Tiny text gets skipped; big, clear words get read. These 25 Canva Pinterest pin templates start with large headlines that stay readable at real feed size on phone and desktop, plus a swipe file of 50 headline ideas for good pinterest pin design. Edit them with a free Canva account.",
+   "alt": "Light blue pin: \"Tiny text? Nobody reads it.\" A BEFORE pin with tiny unreadable lines next to an AFTER pin with big yellow words \"Big clear words\". Below: 25 Canva pin templates.",
+   "link": "https://payhip.com/b/UaXtD",
+   "board": "Pinterest Pin Design",
+   "keywords": [
+    "pinterest pin design"
+   ],
+   "when": "2026-12-08 21:05"
+  }
+ ],
+ "threads": []
+}

@@ -1,0 +1,1084 @@
+{
+ "week": "2026-12-07",
+ "approved": false,
+ "note": "35 pins, Dec 10-26: 5 product links, each about 3 times a week, never on back-to-back days.",
+ "pins": [
+  {
+   "id": "p1",
+   "design": {
+    "style": "bold",
+    "bg": "#111111",
+    "ink": "#F5C518",
+    "accent": "#FFFFFF",
+    "lines": [
+     [
+      "STOP",
+      0
+     ],
+     [
+      "POSTING",
+      0
+     ],
+     [
+      "PINS",
+      0
+     ],
+     [
+      "NOBODY",
+      1
+     ],
+     [
+      "CLICKS",
+      0
+     ]
+    ],
+    "button": "GET PIN TEMPLATES →",
+    "button_bg": "#FFFFFF",
+    "button_ink": "#111111"
+   },
+   "title": "No Clicks? Pinterest Pin Templates People Can Read",
+   "description": "Pins get no clicks? Use readable pin templates. Often the words are too small to read in the feed, so people scroll past before they ever see your link. These 25 Canva Pinterest pin templates use big, clear headlines checked at real phone and desktop feed size. Made for small businesses and digital product sellers, and you can edit them with a free Canva account.",
+   "alt": "Black pin with big yellow and white words \"Stop posting pins nobody clicks\" and a button \"Get pin templates.\"",
+   "link": "https://payhip.com/b/UaXtD",
+   "board": "Pinterest Pin Templates",
+   "keywords": [
+    "pinterest pin templates",
+    "pinterest templates"
+   ],
+   "when": "2026-12-10 09:10"
+  },
+  {
+   "id": "h1",
+   "design": {
+    "style": "hook",
+    "bg": "#F6F1E7",
+    "ink": "#1E1E1E",
+    "s1": "Stuck on what to write on your pin?",
+    "s2": "Fill in a headline.",
+    "mark": "#9FD8CB",
+    "circle_bg": "#B5482A",
+    "circle_ink": "#FFFFFF",
+    "circle_text": "free\nheadlines",
+    "arrow": "#B5482A"
+   },
+   "title": "Pinterest Pin Ideas: Fill-In Headlines When You're Stuck",
+   "description": "Stuck on pin text? Fill in a ready headline. This free cheat sheet gives you 10 fill-in-the-blank headlines, each with an example, plus 5 rules for pin text people can read and find in search. Swap in your topic and keywords and you have fresh pinterest pin ideas for your next batch. 2-page PDF, free download.",
+   "alt": "Cream pin in typewriter text: \"Stuck on what to write on your pin? Fill in a headline.\" An arrow points to a rust circle that says \"free headlines\".",
+   "link": "https://payhip.com/b/GXURd",
+   "board": "Pinterest Pin Design",
+   "keywords": [
+    "pinterest pin ideas"
+   ],
+   "when": "2026-12-10 19:15"
+  },
+  {
+   "id": "s1",
+   "design": {
+    "style": "myth",
+    "myth": "Pretty pins\nget found",
+    "fact": "KEYWORDS\nGET PINS\nFOUND",
+    "top_bg": "#EDE6DA",
+    "top_ink": "#2B1D16",
+    "strike": "#C4552B",
+    "bottom_bg": "#1E2E4F",
+    "bottom_ink": "#FFFFFF",
+    "myth_pill_bg": "#2B1D16",
+    "myth_pill_ink": "#EDE6DA",
+    "fact_pill_bg": "#F2C94C",
+    "fact_pill_ink": "#1E2E4F",
+    "handle_ink": "#F2C94C"
+   },
+   "title": "Pinterest SEO: Keywords Get Pins Found, Not Looks | Keyword Tracker",
+   "description": "Pins need keywords people search to get found. Pinterest SEO works like a search engine: your pin shows up when its title, description and board match what people type. The Pinterest Keyword Tracker helps you find real searches, check how many people search each one, scores them for you, and tracks the clicks from every pin. Excel file that also opens in Google Sheets, with an 11-page quick-start guide.",
+   "alt": "Two-part pin. Top: \"Pretty pins get found\" crossed out under a MYTH label. Bottom: \"Keywords get pins found\" in big white letters under a FACT label.",
+   "link": "https://payhip.com/b/EKT5B",
+   "board": "Pinterest SEO",
+   "keywords": [
+    "pinterest seo"
+   ],
+   "when": "2026-12-11 09:10"
+  },
+  {
+   "id": "c1",
+   "design": {
+    "style": "hook",
+    "bg": "#FBF8F2",
+    "ink": "#1E1E1E",
+    "s1": "Want to sell on Pinterest?",
+    "s2": "Set up your account first.",
+    "mark": "#F2C94C",
+    "circle_bg": "#3F5A3A",
+    "circle_ink": "#FFFFFF",
+    "circle_text": "free\nchecklist",
+    "arrow": "#3F5A3A"
+   },
+   "title": "How to Sell on Pinterest: Set Up First | Free Setup Checklist",
+   "description": "Selling on Pinterest? Set up your account first. Getting found starts with the basics: a business account, a claimed website and boards that tell Pinterest what you sell. This free setup checklist walks you through all of it one box at a time, then covers keywords, pins and a pinning routine you can keep up. Desktop and phone PDF versions included.",
+   "alt": "Off-white pin in typewriter text: \"Want to sell on Pinterest? Set up your account first.\" An arrow points to a green circle that says \"free checklist\".",
+   "link": "https://payhip.com/b/PBudZ",
+   "board": "How to Sell on Pinterest",
+   "keywords": [
+    "how to sell on pinterest"
+   ],
+   "when": "2026-12-11 13:45"
+  },
+  {
+   "id": "p2",
+   "design": {
+    "style": "hook",
+    "bg": "#E7E3DC",
+    "ink": "#1E1E1E",
+    "s1": "Your pin got seen.",
+    "s2": "Nobody could read it.",
+    "mark": "#F2C94C",
+    "circle_bg": "#2F6F6A",
+    "circle_ink": "#F4EFE6",
+    "circle_text": "25 pin\ntemplates",
+    "arrow": "#C8901A"
+   },
+   "title": "Unreadable Pins? Pinterest Pin Design Fix | 25 Canva Templates",
+   "description": "Unreadable pins? Fix your Pinterest pin design. On a phone, Pinterest shows your pin at about a fifth of its real size, so small words blur and nobody can read them. Get 25 Pinterest pin templates in 4 styles, built in Canva to stay readable at that size. Change the words, colours and photos to match your brand.",
+   "alt": "Typewriter-style text \"Your pin got seen. Nobody could read it.\" with a yellow highlight and an arrow pointing to a teal circle that says \"25 pin templates.\"",
+   "link": "https://payhip.com/b/UaXtD",
+   "board": "Pinterest Pin Design",
+   "keywords": [
+    "pinterest pin design",
+    "pinterest pin templates"
+   ],
+   "when": "2026-12-12 14:50"
+  },
+  {
+   "id": "f1",
+   "design": {
+    "style": "myth",
+    "myth": "Popular keywords\nare always best",
+    "fact": "CHECK THE\nTOP PINS\nFIRST",
+    "top_bg": "#FDF3E1",
+    "top_ink": "#3A2E5C",
+    "strike": "#C4552B",
+    "bottom_bg": "#3A2E5C",
+    "bottom_ink": "#FFFFFF",
+    "myth_pill_bg": "#3A2E5C",
+    "myth_pill_ink": "#FDF3E1",
+    "fact_pill_bg": "#F2C94C",
+    "fact_pill_ink": "#3A2E5C",
+    "handle_ink": "#F2C94C"
+   },
+   "title": "Pinterest SEO Tips: Check the Top Pins Before You Pick a Keyword",
+   "description": "Popular keyword, wrong pins? Check first. Some keywords get lots of searches but show pins that have nothing to do with what you sell. Search it, look at the top pins, and only keep it if they match. One of the most useful pinterest seo tips, and the free Keyword Starter Sheet walks you through it with real examples and a worksheet.",
+   "alt": "Two-part pin. Top: \"Popular keywords are always best\" crossed out under a MYTH label. Bottom: \"Check the top pins first\" in big white letters under a FACT label.",
+   "link": "https://payhip.com/b/IYE6t",
+   "board": "Pinterest SEO",
+   "keywords": [
+    "pinterest seo tips"
+   ],
+   "when": "2026-12-12 20:50"
+  },
+  {
+   "id": "h2",
+   "design": {
+    "style": "myth",
+    "myth": "Clever titles\nget clicks",
+    "fact": "CLEAR BEATS\nCLEVER",
+    "top_bg": "#E8EEF4",
+    "top_ink": "#1C2A44",
+    "strike": "#C4552B",
+    "bottom_bg": "#0F5257",
+    "bottom_ink": "#FFFFFF",
+    "myth_pill_bg": "#1C2A44",
+    "myth_pill_ink": "#E8EEF4",
+    "fact_pill_bg": "#F2C94C",
+    "fact_pill_ink": "#0F5257",
+    "handle_ink": "#F2C94C"
+   },
+   "title": "Pinterest Pin Ideas: Clear Beats Clever | Free Headline Cheat Sheet",
+   "description": "Clever titles get skipped; clear ones get read. Pinterest works like search, so a title that says plainly what the pin is about does two jobs: people understand it at a glance, and search can match it. The free Pin Headline Cheat Sheet has 5 rules like this one and 10 fill-in headlines to turn into new pinterest pin ideas.",
+   "alt": "Two-part pin. Top: \"Clever titles get clicks\" crossed out under a MYTH label. Bottom: \"Clear beats clever\" in big white letters under a FACT label.",
+   "link": "https://payhip.com/b/GXURd",
+   "board": "Pinterest Marketing Tips",
+   "keywords": [
+    "pinterest pin ideas"
+   ],
+   "when": "2026-12-13 09:10"
+  },
+  {
+   "id": "k2",
+   "design": {
+    "style": "steps",
+    "head": "SELL ON\nPINTEREST",
+    "steps": [
+     "Find keywords\nbuyers search",
+     "Pick the best\nones to pin",
+     "Track which\npins get clicks"
+    ],
+    "foot": "Pinterest Keyword Tracker",
+    "bg": "#2F6F6A",
+    "ink": "#FFFFFF",
+    "num_bg": "#F2C94C",
+    "num_ink": "#1E1E1E",
+    "step_ink": "#FFFFFF",
+    "foot_ink": "#FBE7A1",
+    "handle_ink": "#FFFFFF"
+   },
+   "title": "How to Sell on Pinterest: Keywords First | 3 Steps + Tracker",
+   "description": "No sales from Pinterest? Start with keywords. Buyers find products on Pinterest by searching, so pick the keywords they type, put the best ones on your pins, then see which pins get clicks. The Pinterest Keyword Tracker keeps all of it in one spreadsheet: it scores each keyword, marks your top picks and keeps a log of every pin and its clicks. A guide with screenshots shows every click.",
+   "alt": "Teal pin titled \"Sell on Pinterest\" with three numbered steps: find keywords buyers search, pick the best ones to pin, track which pins get clicks. Footer: Pinterest Keyword Tracker.",
+   "link": "https://payhip.com/b/EKT5B",
+   "board": "How to Sell on Pinterest",
+   "keywords": [
+    "how to sell on pinterest"
+   ],
+   "when": "2026-12-13 10:20"
+  },
+  {
+   "id": "f2",
+   "design": {
+    "style": "steps",
+    "head": "KEYWORD\nRESEARCH",
+    "steps": [
+     "Type your idea\ninto search",
+     "Note what\nPinterest suggests",
+     "Check the\ntop pins"
+    ],
+    "foot": "Free keyword starter sheet",
+    "bg": "#F4EEE6",
+    "ink": "#1C2A44",
+    "num_bg": "#B5482A",
+    "num_ink": "#FFFFFF",
+    "step_ink": "#1C2A44",
+    "foot_ink": "#9A3F1E",
+    "handle_ink": "#1C2A44"
+   },
+   "title": "Pinterest Keyword Research: Start Here | Free Worksheet",
+   "description": "Not sure which keywords to use? Start here. Begin your pinterest keyword research in Pinterest's own search bar: type your idea, write down the suggestions, then check that the top pins match what you sell. The free starter sheet covers all 4 steps and includes a worksheet for 12 keyword ideas.",
+   "alt": "Cream pin titled \"Keyword research\" with three numbered steps: type your idea into search, note what Pinterest suggests, check the top pins. Footer: free keyword starter sheet.",
+   "link": "https://payhip.com/b/IYE6t",
+   "board": "Pinterest SEO",
+   "keywords": [
+    "pinterest keyword research"
+   ],
+   "when": "2026-12-14 11:35"
+  },
+  {
+   "id": "s3",
+   "design": {
+    "style": "ba",
+    "head": "TINY TEXT?\nNOBODY READS IT",
+    "after_text": "BIG\nCLEAR\nWORDS",
+    "sub": "25 Canva pin templates",
+    "bg": "#DCE8F2",
+    "ink": "#1E2E4F",
+    "before_card": "#FFFFFF",
+    "before_lines": "#9AA6B5",
+    "after_card": "#1E2E4F",
+    "after_ink": "#F2C94C",
+    "pill_bg": "#1E2E4F",
+    "pill_ink": "#FFFFFF",
+    "sub_ink": "#1E2E4F",
+    "handle_ink": "#1E2E4F"
+   },
+   "title": "Pinterest Pin Design Before & After | 25 Canva Templates With Big Text",
+   "description": "Small words blur; big ones get read. This before-and-after shows what good pinterest pin design changes: a pin crammed with tiny text next to one with a few large words. The pack gives you 25 Canva layouts that start from the large-words side, plus 50 fill-in headline ideas. You can edit every one with a free Canva login.",
+   "alt": "Light blue pin: \"Tiny text? Nobody reads it.\" A BEFORE pin with tiny unreadable lines next to an AFTER pin with big yellow words \"Big clear words\". Below: 25 Canva pin templates.",
+   "link": "https://payhip.com/b/UaXtD",
+   "board": "Pinterest Pin Design",
+   "keywords": [
+    "pinterest pin design"
+   ],
+   "when": "2026-12-14 13:20"
+  },
+  {
+   "id": "c3",
+   "design": {
+    "style": "myth",
+    "myth": "You need\nfollowers first",
+    "fact": "PEOPLE FIND\nPINS BY\nSEARCHING",
+    "top_bg": "#F3E9DC",
+    "top_ink": "#5B1F2A",
+    "strike": "#2F6F6A",
+    "bottom_bg": "#5B1F2A",
+    "bottom_ink": "#F3E9DC",
+    "myth_pill_bg": "#5B1F2A",
+    "myth_pill_ink": "#F3E9DC",
+    "fact_pill_bg": "#F3E9DC",
+    "fact_pill_ink": "#5B1F2A",
+    "handle_ink": "#F3E9DC"
+   },
+   "title": "Pinterest Business Account: No Followers Needed to Start",
+   "description": "No followers? Start with a business account. On Pinterest, people find pins by searching, so a new account with zero followers can still show up. This free checklist shows you how to switch to a free Pinterest business account, polish your profile, claim your website and set up boards, step by step.",
+   "alt": "Two-part pin. Top: \"You need followers first\" crossed out under a MYTH label. Bottom: \"People find pins by searching\" in big cream letters under a FACT label.",
+   "link": "https://payhip.com/b/PBudZ",
+   "board": "Pinterest Business Account",
+   "keywords": [
+    "pinterest business account"
+   ],
+   "when": "2026-12-14 20:15"
+  },
+  {
+   "id": "h3",
+   "design": {
+    "style": "steps",
+    "head": "BETTER PIN\nHEADLINES",
+    "steps": [
+     "Lead with what\npeople search",
+     "Name the problem,\nthen the fix",
+     "Keep the text\non the pin short"
+    ],
+    "foot": "Free headline cheat sheet",
+    "bg": "#3A2E5C",
+    "ink": "#FFFFFF",
+    "num_bg": "#F2C94C",
+    "num_ink": "#3A2E5C",
+    "step_ink": "#FFFFFF",
+    "foot_ink": "#F7E3A3",
+    "handle_ink": "#FFFFFF"
+   },
+   "title": "Pinterest Pin Design Ideas: Headline Rules | Free Cheat Sheet",
+   "description": "Weak pin headlines? Follow 3 simple rules. Start with the keywords people search, name the problem before the fix, and keep the text on your design short enough to read on a phone. The free cheat sheet explains all 5 headline rules with before-and-after examples, then lists 10 headline patterns to try on new pinterest pin design ideas.",
+   "alt": "Purple pin titled \"Better pin headlines\" with three numbered steps: lead with what people search, name the problem then the fix, keep the text on the pin short. Footer: free headline cheat sheet.",
+   "link": "https://payhip.com/b/GXURd",
+   "board": "Pinterest Pin Design",
+   "keywords": [
+    "pinterest pin design ideas"
+   ],
+   "when": "2026-12-15 13:05"
+  },
+  {
+   "id": "k3",
+   "design": {
+    "style": "bold",
+    "bg": "#F4EEE6",
+    "ink": "#2B1D16",
+    "accent": "#9A3F1E",
+    "lines": [
+     [
+      "WHICH PINS",
+      0
+     ],
+     [
+      "GET CLICKS?",
+      0
+     ],
+     [
+      "STOP",
+      1
+     ],
+     [
+      "GUESSING.",
+      1
+     ]
+    ],
+    "button": "TRACK YOUR PINS →",
+    "button_bg": "#2B1D16",
+    "button_ink": "#F4EEE6"
+   },
+   "title": "Pinterest Analytics: Track Pin Clicks in One Spreadsheet",
+   "description": "Not sure which pins work? Track their clicks. Pinterest analytics shows clicks one pin at a time, which makes the pattern hard to spot. Write each pin in the Pinterest Keyword Tracker, add its clicks, and see which keywords bring people to your shop, offer or link. It also helps you find and score new keywords to pin next. Excel file, opens in Google Sheets too, with a quick-start guide.",
+   "alt": "Cream pin with big dark brown words \"Which pins get clicks?\" and dark orange \"Stop guessing.\" A dark button says \"Track your pins\".",
+   "link": "https://payhip.com/b/EKT5B",
+   "board": "Pinterest Marketing Tips",
+   "keywords": [
+    "pinterest analytics"
+   ],
+   "when": "2026-12-15 20:40"
+  },
+  {
+   "id": "s2",
+   "design": {
+    "style": "steps",
+    "head": "NEW TO\nPINTEREST?",
+    "steps": [
+     "Switch to a free\nbusiness account",
+     "Find keywords\npeople search",
+     "Build boards\naround them"
+    ],
+    "foot": "Free 5-step setup checklist",
+    "bg": "#F6E3C7",
+    "ink": "#5A2A18",
+    "num_bg": "#2F6F6A",
+    "num_ink": "#FFFFFF",
+    "step_ink": "#2B1D16",
+    "foot_ink": "#8E3F22",
+    "handle_ink": "#5A2A18"
+   },
+   "title": "Pinterest for Business: Where to Start | Free Setup Checklist",
+   "description": "New to Pinterest? Use this free setup checklist. It takes you through 5 sections in order: switch to a free business account and claim your website, find keywords people search, build 5 to 8 boards, make pins that get found, and keep a steady pinning routine. Get Pinterest for business set up the right way. Comes as a 3-page desktop PDF and a 6-page phone version.",
+   "alt": "Cream pin titled \"New to Pinterest?\" with three numbered steps: switch to a free business account, find keywords people search, build boards around them. Footer: free 5-step setup checklist.",
+   "link": "https://payhip.com/b/PBudZ",
+   "board": "Pinterest for Business",
+   "keywords": [
+    "pinterest for business"
+   ],
+   "when": "2026-12-16 09:35"
+  },
+  {
+   "id": "f3",
+   "design": {
+    "style": "bold",
+    "bg": "#0F5257",
+    "ink": "#FFFFFF",
+    "accent": "#F2C94C",
+    "lines": [
+     [
+      "GUESSING",
+      0
+     ],
+     [
+      "YOUR",
+      0
+     ],
+     [
+      "KEYWORDS?",
+      1
+     ],
+     [
+      "CHECK THEM.",
+      0
+     ]
+    ],
+    "button": "FREE WORKSHEET →",
+    "button_bg": "#F2C94C",
+    "button_ink": "#0F5257"
+   },
+   "title": "Pinterest SEO Keywords: Stop Guessing, Check Them | Free Worksheet",
+   "description": "Guessing keywords? Check them in search. Good pinterest seo keywords show up in Pinterest's search suggestions and bring up top pins that match what you sell. A free 2-page starter sheet shows how to check both, where to put the keywords you keep, and gives you a worksheet to sort your ideas.",
+   "alt": "Teal pin with big white words \"Guessing your keywords? Check them.\", with \"keywords?\" in yellow. A yellow button says \"Free worksheet\".",
+   "link": "https://payhip.com/b/IYE6t",
+   "board": "Pinterest SEO",
+   "keywords": [
+    "pinterest seo keywords"
+   ],
+   "when": "2026-12-16 15:40"
+  },
+  {
+   "id": "t7",
+   "design": {
+    "style": "editorial",
+    "bg": "#E9DCCB",
+    "frame": "#5B1F2A",
+    "ink": "#FBF3EA",
+    "accent": "#F2C94C",
+    "sub_ink": "#F2D7C9",
+    "handle_ink": "#5B1F2A",
+    "kicker": "NO DESIGN SKILLS?",
+    "head": [
+     [
+      "Start from a\n",
+      0
+     ],
+     [
+      "pin template",
+      1
+     ]
+    ],
+    "sub": "25 ready to edit in Canva"
+   },
+   "title": "Can't Design? Pinterest Pin Templates, Ready to Edit in Canva",
+   "description": "Can't design? Start from a pin template. These 25 Pinterest pin templates are ready to edit in Canva: swap in your own headline, colours and link. Every layout leads with a big headline people can read at feed size, and a bonus list of 50 headlines helps when you're stuck for words. Editable on Canva's free plan.",
+   "alt": "Cream pin with a dark red arch: \"No design skills? Start from a pin template\", with \"pin template\" in yellow italics. Below: 25 ready to edit in Canva.",
+   "link": "https://payhip.com/b/UaXtD",
+   "board": "Pinterest Pin Templates",
+   "keywords": [
+    "pinterest pin templates"
+   ],
+   "when": "2026-12-17 15:10"
+  },
+  {
+   "id": "h7",
+   "design": {
+    "style": "hook",
+    "bg": "#22352A",
+    "ink": "#F3E9DC",
+    "s1": "Staring at a blank pin title?",
+    "s2": "Use a fill-in headline.",
+    "mark": "#E8B64F",
+    "dark": true,
+    "circle_bg": "#E8B64F",
+    "circle_ink": "#22352A",
+    "circle_text": "free\nideas",
+    "arrow": "#E8B64F"
+   },
+   "title": "Blank Pin Title? 10 Free Pinterest Pin Ideas to Fill In",
+   "description": "Blank title box? Start from a pattern. Pick a fill-in headline like \"Stop guessing ___. Start with ___.\", add your own topic and keywords, then check it against the 40-character rule so the point shows in the feed. A free set of pinterest pin ideas made for sellers, affiliates and shop owners.",
+   "alt": "Dark green pin in typewriter text: \"Staring at a blank pin title? Use a fill-in headline.\" An arrow points to a gold circle that says \"free ideas\".",
+   "link": "https://payhip.com/b/GXURd",
+   "board": "Pinterest Pin Design",
+   "keywords": [
+    "pinterest pin ideas"
+   ],
+   "when": "2026-12-17 19:15"
+  },
+  {
+   "id": "a1",
+   "design": {
+    "style": "hook",
+    "bg": "#F5EFE6",
+    "ink": "#2A1E18",
+    "s1": "Search your product on Pinterest.",
+    "s2": "Can't find your pin?",
+    "mark": "#F4C3A1",
+    "circle_bg": "#9A4A2C",
+    "circle_ink": "#FBF3EA",
+    "circle_text": "pick better\nkeywords",
+    "arrow": "#9A4A2C"
+   },
+   "title": "Can't Find Your Own Pin? Pinterest SEO Fix for Affiliate Marketing",
+   "description": "Can't find your own pin? Pick better keywords. Try this: search the product you promote on Pinterest. If your pin isn't there, Pinterest doesn't know who to show it to. The Pinterest Keyword Tracker and its guide help you find the keywords people actually type, check how many search them, and log each pin's clicks. Made for affiliate marketers and online sellers.",
+   "alt": "Typewriter-style text \"Search your product on Pinterest. Can't find your pin?\" with a peach highlight and an arrow pointing to a rust circle that says \"pick better keywords.\"",
+   "link": "https://payhip.com/b/EKT5B",
+   "board": "Pinterest Affiliate Marketing",
+   "keywords": [
+    "pinterest seo",
+    "pinterest affiliate marketing"
+   ],
+   "when": "2026-12-18 10:05"
+  },
+  {
+   "id": "c2",
+   "design": {
+    "style": "bold",
+    "bg": "#2346A0",
+    "ink": "#FFFFFF",
+    "accent": "#F2C94C",
+    "lines": [
+     [
+      "NO PINTEREST",
+      0
+     ],
+     [
+      "PLAN YET?",
+      1
+     ],
+     [
+      "USE A FREE",
+      0
+     ],
+     [
+      "CHECKLIST.",
+      0
+     ]
+    ],
+    "button": "GET THE CHECKLIST →",
+    "button_bg": "#F2C94C",
+    "button_ink": "#1C2A44"
+   },
+   "title": "Pinterest Marketing Strategy: Start Here | Free 5-Step Checklist",
+   "description": "No Pinterest plan? Follow a 5-step checklist. A simple Pinterest marketing strategy has five parts: your account setup, keyword research, boards, pins and a steady pinning routine. This free checklist breaks each part into tick boxes you can follow in order, on desktop or phone.",
+   "alt": "Blue pin with big white words \"No Pinterest plan yet? Use a free checklist\", with \"plan yet?\" in yellow. A yellow button says \"Get the checklist\".",
+   "link": "https://payhip.com/b/PBudZ",
+   "board": "Pinterest Marketing Strategy",
+   "keywords": [
+    "pinterest marketing strategy"
+   ],
+   "when": "2026-12-18 19:25"
+  },
+  {
+   "id": "p3",
+   "design": {
+    "style": "pack",
+    "bg": "#B7C4AE",
+    "mosaic": "WARM",
+    "fill": "#FBF8F2",
+    "num": "25",
+    "title": "CANVA PIN\nTEMPLATES",
+    "sub": "if nobody reads\nyour pins",
+    "ink": "#2E3A2B",
+    "sub_ink": "#3F5A3A"
+   },
+   "title": "Pinterest Pin Templates If Nobody Reads Your Pins (25 for Canva)",
+   "description": "Nobody reading your pins? Try these 25 templates. Built for digital product sellers, each of these Pinterest templates has a bold, easy-to-read headline in a wide range of colours, so your pin still reads when it shows up small. Swap in your own words and product photos in Canva. A headline swipe file is included to help you write them.",
+   "alt": "A grid of colourful pin designs with a cream circle in the middle that says \"25 Canva pin templates if nobody reads your pins.\"",
+   "link": "https://payhip.com/b/UaXtD",
+   "board": "Pinterest Pin Templates",
+   "keywords": [
+    "pinterest pin templates",
+    "pinterest templates"
+   ],
+   "when": "2026-12-19 09:50"
+  },
+  {
+   "id": "f4",
+   "design": {
+    "style": "hook",
+    "bg": "#EAF2F0",
+    "ink": "#1E1E1E",
+    "s1": "Nobody finding your pins?",
+    "s2": "Start with the search bar.",
+    "mark": "#F2C94C",
+    "circle_bg": "#1C2A44",
+    "circle_ink": "#FFFFFF",
+    "circle_text": "free\nworksheet",
+    "arrow": "#1C2A44"
+   },
+   "title": "Pinterest SEO Tips: Start With the Search Bar | Free Keyword Worksheet",
+   "description": "Pins not found? Start with the search bar. Among the simplest pinterest seo tips: type what your buyer wants into Pinterest search and write down what it suggests. Those suggestions come from real searches. This free starter sheet turns that into 4 steps and a fill-in worksheet.",
+   "alt": "Pale mint pin in typewriter text: \"Nobody finding your pins? Start with the search bar.\" An arrow points to a navy circle that says \"free worksheet\".",
+   "link": "https://payhip.com/b/IYE6t",
+   "board": "Pinterest Marketing Tips",
+   "keywords": [
+    "pinterest seo tips"
+   ],
+   "when": "2026-12-19 20:50"
+  },
+  {
+   "id": "h6",
+   "design": {
+    "style": "editorial",
+    "bg": "#F3E9DC",
+    "frame": "#1E3A34",
+    "ink": "#F3E9DC",
+    "accent": "#E8B64F",
+    "sub_ink": "#DDE3D3",
+    "handle_ink": "#1E3A34",
+    "kicker": "PIN HEADLINES",
+    "head": [
+     [
+      "Your pin needs\na better ",
+      0
+     ],
+     [
+      "headline",
+      1
+     ]
+    ],
+    "sub": "10 fill-in ideas, free"
+   },
+   "title": "Pinterest Pin Ideas: Write Better Headlines | Free Cheat Sheet",
+   "description": "Good pin, weak headline? Fix the wording. A strong design can still get scrolled past when the headline is vague. This free sheet shows 5 rules for writing headlines that say what your pin is about, with examples, and 10 fill-in patterns to try as pinterest pin ideas on your next pins.",
+   "alt": "Cream pin with a dark green arch: \"Pin headlines. Your pin needs a better headline\", with \"headline\" in gold italics. Below: 10 fill-in ideas, free.",
+   "link": "https://payhip.com/b/GXURd",
+   "board": "Pinterest Marketing Tips",
+   "keywords": [
+    "pinterest pin ideas"
+   ],
+   "when": "2026-12-20 09:10"
+  },
+  {
+   "id": "a2",
+   "design": {
+    "style": "bold",
+    "bg": "#1E1E24",
+    "ink": "#FFFFFF",
+    "accent": "#FFD23F",
+    "lines": [
+     [
+      "YOUR AFFILIATE",
+      0
+     ],
+     [
+      "PIN ISN'T",
+      0
+     ],
+     [
+      "THE PROBLEM.",
+      0
+     ],
+     [
+      "THE KEYWORDS",
+      1
+     ],
+     [
+      "ON IT ARE.",
+      1
+     ]
+    ],
+    "button": "FIX YOUR KEYWORDS →",
+    "button_bg": "#FFD23F",
+    "button_ink": "#1E1E24"
+   },
+   "title": "Pinterest Affiliate Marketing Pins Flop? It's the Keywords",
+   "description": "Affiliate pins flopping? Change the keywords. A pin can look great and still get skipped when its title uses keywords nobody types into Pinterest search. With the Pinterest Keyword Tracker you look up what people search, see if each keyword is growing, and get your best ones marked as top picks, so your Pinterest SEO starts from real searches.",
+   "alt": "Charcoal pin with big white and yellow words \"Your affiliate pin isn't the problem. The keywords on it are.\" and a yellow button \"Fix your keywords.\"",
+   "link": "https://payhip.com/b/EKT5B",
+   "board": "Pinterest Affiliate Marketing",
+   "keywords": [
+    "pinterest affiliate marketing",
+    "pinterest seo"
+   ],
+   "when": "2026-12-20 14:05"
+  },
+  {
+   "id": "f7",
+   "design": {
+    "style": "myth",
+    "myth": "More keywords,\nmore views",
+    "fact": "ONE MAIN\nKEYWORD\nPER PIN",
+    "top_bg": "#EAF2F0",
+    "top_ink": "#0F5257",
+    "strike": "#C4552B",
+    "bottom_bg": "#1E1E24",
+    "bottom_ink": "#FFFFFF",
+    "myth_pill_bg": "#0F5257",
+    "myth_pill_ink": "#FFFFFF",
+    "fact_pill_bg": "#9FD8CB",
+    "fact_pill_ink": "#1E1E24",
+    "handle_ink": "#9FD8CB"
+   },
+   "title": "Pinterest SEO Tips: One Main Keyword Per Pin | Free Starter Sheet",
+   "description": "Stuffing keywords? Pick one main one. Packing every keyword into one pin makes the topic of the pin unclear. Choose a main keyword, use it in the title, the opening of the description and the board, and let related keywords support it. Practical pinterest seo tips from the Keyword Starter Sheet, free to download.",
+   "alt": "Two-part pin. Top: \"More keywords, more views\" crossed out under a MYTH label. Bottom: \"One main keyword per pin\" in big white letters under a FACT label.",
+   "link": "https://payhip.com/b/IYE6t",
+   "board": "Pinterest SEO",
+   "keywords": [
+    "pinterest seo tips"
+   ],
+   "when": "2026-12-21 11:35"
+  },
+  {
+   "id": "p4",
+   "design": {
+    "style": "bold",
+    "bg": "#1C2A44",
+    "ink": "#FFFFFF",
+    "accent": "#FF8A66",
+    "lines": [
+     [
+      "NOBODY READS",
+      1
+     ],
+     [
+      "TINY TEXT.",
+      1
+     ],
+     [
+      "USE 25 PIN",
+      0
+     ],
+     [
+      "TEMPLATES",
+      0
+     ],
+     [
+      "THAT FIX IT",
+      0
+     ]
+    ],
+    "button": "SEE THE TEMPLATES →",
+    "button_bg": "#FFFFFF",
+    "button_ink": "#1C2A44"
+   },
+   "title": "Tiny Pin Text? Pinterest Marketing Tips: 25 Templates That Fix It",
+   "description": "Tiny text gets skipped? These templates fix it. A simple Pinterest marketing tip for beginners: if the words on your pin are small or low contrast, they turn into a blur in the feed. This pack of 25 Pinterest pin templates for Canva fixes that with large headlines and strong colour contrast, all checked at real feed size, so your pin is easy to read at a glance.",
+   "alt": "Navy pin with coral words \"Nobody reads tiny text.\" and white words \"Use 25 pin templates that fix it,\" with a button \"See the templates.\"",
+   "link": "https://payhip.com/b/UaXtD",
+   "board": "Pinterest Marketing Tips",
+   "keywords": [
+    "pinterest marketing tips",
+    "pinterest pin templates"
+   ],
+   "when": "2026-12-21 19:55"
+  },
+  {
+   "id": "a3",
+   "design": {
+    "style": "editorial",
+    "bg": "#2F6F6A",
+    "frame": "#F4EFE6",
+    "ink": "#1E2E2B",
+    "accent": "#9A4A2C",
+    "sub_ink": "#2F3F3C",
+    "handle_ink": "#F4EFE6",
+    "kicker": "FOR AFFILIATES",
+    "head": [
+     [
+      "New to\n",
+      0
+     ],
+     [
+      "Pinterest",
+      1
+     ],
+     [
+      "?",
+      0
+     ]
+    ],
+    "sub": "start with this free\nsetup checklist"
+   },
+   "title": "New to Pinterest Affiliate Marketing? Free Setup Checklist",
+   "description": "New to Pinterest? Start with this free checklist. Pinterest affiliate marketing runs on search, not followers, which is good news for a brand-new account. The checklist covers setup in order: business account, profile, claiming your site, your first keywords and your first boards. Made for affiliate marketers, digital product sellers and shop owners.",
+   "alt": "Teal pin with a cream arch that says \"For affiliates: New to Pinterest? Start with this free setup checklist.\"",
+   "link": "https://payhip.com/b/PBudZ",
+   "board": "Pinterest Affiliate Marketing",
+   "keywords": [
+    "pinterest affiliate marketing",
+    "pinterest business account"
+   ],
+   "when": "2026-12-21 20:30"
+  },
+  {
+   "id": "k4",
+   "design": {
+    "style": "editorial",
+    "bg": "#2B3A5C",
+    "frame": "#F4EEE6",
+    "ink": "#1C2A44",
+    "accent": "#9A3F1E",
+    "sub_ink": "#3A4A6E",
+    "handle_ink": "#F4EEE6",
+    "kicker": "PINTEREST SEO",
+    "head": [
+     [
+      "Pins getting\n",
+      0
+     ],
+     [
+      "no views?",
+      1
+     ]
+    ],
+    "sub": "start with your keywords"
+   },
+   "title": "Pinterest SEO: Pins Getting No Views? Start With Your Keywords",
+   "description": "No views? Fix the keywords on your pins. Pinterest SEO comes down to words in the right places: your pin title, description and board name. Use keywords people actually search and Pinterest has an audience for your pin. The Pinterest Keyword Tracker lets you look those keywords up, compare their monthly searches and pin your strongest ones first.",
+   "alt": "Navy pin with a cream arch: \"Pinterest SEO. Pins getting no views?\" in serif type, \"no views?\" in rust italics. Below: start with your keywords.",
+   "link": "https://payhip.com/b/EKT5B",
+   "board": "Pinterest SEO",
+   "keywords": [
+    "pinterest seo"
+   ],
+   "when": "2026-12-22 10:40"
+  },
+  {
+   "id": "h5",
+   "design": {
+    "style": "bold",
+    "bg": "#B5482A",
+    "ink": "#FFFFFF",
+    "accent": "#FFF3CC",
+    "lines": [
+     [
+      "OUT OF PIN",
+      0
+     ],
+     [
+      "IDEAS?",
+      1
+     ],
+     [
+      "FILL IN THE",
+      0
+     ],
+     [
+      "BLANKS.",
+      0
+     ]
+    ],
+    "button": "FREE CHEAT SHEET →",
+    "button_bg": "#1E1E24",
+    "button_ink": "#FFFFFF"
+   },
+   "title": "Pinterest Content Ideas: Fill-In Headlines for Your Next Pins",
+   "description": "Out of pin ideas? Fill in the blanks. When you're stuck on pinterest content ideas, start from a headline pattern instead of a blank page: \"How to Get ___ Without ___\", \"The ___ Checklist\" and 8 more, each with an example. Free cheat sheet; page one covers 5 rules for readable pin text.",
+   "alt": "Rust pin with big white words \"Out of pin ideas? Fill in the blanks.\", with \"ideas?\" in pale yellow. A dark button says \"Free cheat sheet\".",
+   "link": "https://payhip.com/b/GXURd",
+   "board": "Pinterest Pin Design",
+   "keywords": [
+    "pinterest content ideas"
+   ],
+   "when": "2026-12-22 13:05"
+  },
+  {
+   "id": "c4",
+   "design": {
+    "style": "pack",
+    "bg": "#E3A27F",
+    "mosaic": "CLAY",
+    "fill": "#FBF3EA",
+    "num": "5",
+    "title": "STEPS TO SELL\nON PINTEREST",
+    "sub": "free setup checklist",
+    "ink": "#5A2A18",
+    "sub_ink": "#8E3F22"
+   },
+   "title": "How to Sell on Pinterest in 5 Steps | Free Checklist for Beginners",
+   "description": "New to selling on Pinterest? Follow 5 steps. Account, keywords, boards, pins, then a routine: that's the order this free checklist puts them in, with tick boxes for each part. Made for digital product sellers, affiliate marketers and shop owners who are just starting out.",
+   "alt": "Clay-coloured pin with a mosaic of small pin shapes and a big cream circle: \"5 steps to sell on Pinterest\", free setup checklist.",
+   "link": "https://payhip.com/b/PBudZ",
+   "board": "How to Sell on Pinterest",
+   "keywords": [
+    "how to sell on pinterest"
+   ],
+   "when": "2026-12-23 14:25"
+  },
+  {
+   "id": "f5",
+   "design": {
+    "style": "editorial",
+    "bg": "#DCE8F2",
+    "frame": "#1E2E4F",
+    "ink": "#FFFFFF",
+    "accent": "#F2C94C",
+    "sub_ink": "#DCE8F2",
+    "handle_ink": "#1E2E4F",
+    "kicker": "KEYWORD CHECK",
+    "head": [
+     [
+      "Where do\n",
+      0
+     ],
+     [
+      "keywords go?",
+      1
+     ]
+    ],
+    "sub": "title, description, board"
+   },
+   "title": "Pinterest SEO Keywords: Where to Put Them on Your Pins",
+   "description": "Found keywords? Put them in 3 places. Your main keyword goes near the start of the pin title, early in the description and in the board name; related ones fit in the rest of the description. The free Pinterest Keyword Starter Sheet shows where pinterest seo keywords go, plus the 3 steps to find them and a worksheet.",
+   "alt": "Light blue pin with a navy arch: \"Keyword check. Where do keywords go?\", with \"keywords go?\" in yellow italics. Below: title, description, board.",
+   "link": "https://payhip.com/b/IYE6t",
+   "board": "Pinterest SEO",
+   "keywords": [
+    "pinterest seo keywords"
+   ],
+   "when": "2026-12-23 15:40"
+  },
+  {
+   "id": "p5",
+   "design": {
+    "style": "hook",
+    "bg": "#FFFFFF",
+    "ink": "#111111",
+    "s1": "Stop guessing what to write.",
+    "s2": "Use these 50 headlines.",
+    "mark": "#FFE14D",
+    "circle_bg": "#111111",
+    "circle_ink": "#FFFFFF",
+    "circle_text": "+ 25 pin\ntemplates",
+    "arrow": "#111111"
+   },
+   "title": "What to Write on Pins? 50 Headline Ideas + 25 Pinterest Pin Templates",
+   "description": "Not sure what to write on pins? Use 50 headlines. Get 50 fill-in-the-blank Pinterest pin title ideas, each matched to a template style, plus 25 editable Canva pin templates to put them on. Pick a headline, fill in the blanks with your topic and drop it into a template. Handy pin ideas for digital product sellers and small businesses.",
+   "alt": "Typewriter-style text \"Stop guessing what to write. Use these 50 headlines.\" with an arrow pointing to a black circle that says \"+ 25 pin templates.\"",
+   "link": "https://payhip.com/b/UaXtD",
+   "board": "Pinterest Pin Design",
+   "keywords": [
+    "pinterest pin ideas",
+    "pinterest pin templates"
+   ],
+   "when": "2026-12-24 13:50"
+  },
+  {
+   "id": "h4",
+   "design": {
+    "style": "pack",
+    "bg": "#9FC3D6",
+    "mosaic": "CREAM",
+    "fill": "#FFFFFF",
+    "num": "10",
+    "title": "FILL-IN PIN\nHEADLINES",
+    "sub": "free cheat sheet",
+    "ink": "#1E2E4F",
+    "sub_ink": "#B5482A"
+   },
+   "title": "10 Fill-In Pinterest Pin Ideas for Headlines | Free Cheat Sheet",
+   "description": "No headline ideas? Use 10 fill-in ones. Each pattern comes with an example, so you can see how it works before you swap in your own topic. Use them for product pins, freebie pins or blog posts. Free 2-page PDF of pinterest pin ideas, with 5 headline rules on page one.",
+   "alt": "Light blue pin with a mosaic of small pin shapes and a big white circle: \"10 fill-in pin headlines\", free cheat sheet.",
+   "link": "https://payhip.com/b/GXURd",
+   "board": "Pinterest Marketing Tips",
+   "keywords": [
+    "pinterest pin ideas"
+   ],
+   "when": "2026-12-24 19:15"
+  },
+  {
+   "id": "c5",
+   "design": {
+    "style": "editorial",
+    "bg": "#DDE3D3",
+    "frame": "#22352A",
+    "ink": "#F4EEE6",
+    "accent": "#E8B64F",
+    "sub_ink": "#DDE3D3",
+    "handle_ink": "#22352A",
+    "kicker": "FOR SELLERS",
+    "head": [
+     [
+      "Pinterest is\na ",
+      0
+     ],
+     [
+      "search\nengine",
+      1
+     ]
+    ],
+    "sub": "free setup checklist"
+   },
+   "title": "Pinterest Is a Search Engine: Set It Up | Free Marketing Strategy Checklist",
+   "description": "Pinterest is search. Set your account up for it. A good Pinterest marketing strategy treats it like a search engine: choose keywords, use them in your profile, boards and pins, and pin on a steady routine. This free checklist takes you through each part one tick box at a time, in a desktop PDF and a phone PDF.",
+   "alt": "Sage pin with a dark green arch: \"For sellers. Pinterest is a search engine\", with \"search engine\" in gold italics. Below: free setup checklist.",
+   "link": "https://payhip.com/b/PBudZ",
+   "board": "Pinterest Marketing Strategy",
+   "keywords": [
+    "pinterest marketing strategy"
+   ],
+   "when": "2026-12-25 09:15"
+  },
+  {
+   "id": "k1",
+   "design": {
+    "style": "hook",
+    "bg": "#1E2E4F",
+    "ink": "#F4EEE6",
+    "s1": "Pinning a lot but no traffic?",
+    "s2": "Check your keywords.",
+    "mark": "#E8684A",
+    "dark": true,
+    "circle_bg": "#F2C94C",
+    "circle_ink": "#1E2E4F",
+    "circle_text": "find\nkeywords",
+    "arrow": "#F2C94C"
+   },
+   "title": "No Pinterest Traffic? Check Keywords First | Keyword Tracker",
+   "description": "No traffic? Pin with keywords people search. Pinterest traffic comes from search, so a pin is only shown when its words line up with real searches. Inside the Pinterest Keyword Tracker you'll see where Pinterest lists monthly searches for each keyword; it scores your options, marks the strongest as Top pick and keeps a click log for every pin. For Excel and Google Sheets.",
+   "alt": "Navy pin in typewriter text: \"Pinning a lot but no traffic? Check your keywords.\" An arrow points to a yellow circle that says \"find keywords\".",
+   "link": "https://payhip.com/b/EKT5B",
+   "board": "Pinterest Marketing Strategy",
+   "keywords": [
+    "pinterest traffic"
+   ],
+   "when": "2026-12-25 20:20"
+  },
+  {
+   "id": "f6",
+   "design": {
+    "style": "bold",
+    "bg": "#F2C94C",
+    "ink": "#1E1E1E",
+    "accent": "#8A3516",
+    "lines": [
+     [
+      "4 STEPS TO",
+      0
+     ],
+     [
+      "KEYWORDS",
+      1
+     ],
+     [
+      "PEOPLE",
+      0
+     ],
+     [
+      "SEARCH.",
+      0
+     ]
+    ],
+    "button": "FREE WORKSHEET →",
+    "button_bg": "#1E1E1E",
+    "button_ink": "#F2C94C"
+   },
+   "title": "Pinterest Keyword Research in 4 Steps (Free Worksheet)",
+   "description": "Don't know where to start? Follow 4 steps. Write what your buyer would type, run it through Pinterest search, check the top pins, then give each pin one main keyword. This free pinterest keyword research sheet explains each step with examples from real keyword checks and ends with a worksheet for 12 ideas.",
+   "alt": "Yellow pin with big black words \"4 steps to keywords people search.\", with \"keywords\" in dark orange. A black button says \"Free worksheet\".",
+   "link": "https://payhip.com/b/IYE6t",
+   "board": "Pinterest Marketing Tips",
+   "keywords": [
+    "pinterest keyword research"
+   ],
+   "when": "2026-12-26 20:50"
+  }
+ ],
+ "threads": []
+}

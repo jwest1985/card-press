@@ -1,0 +1,6 @@
+out/
+__pycache__/
+*.pyc
+
+# private keyword research: kept out of the public repo
+keywords.json

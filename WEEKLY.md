@@ -1,0 +1,60 @@
+# Weekly run (Claude + John, one session a week)
+
+Everything about a week lives in one file: `weeks/<monday date>.json`. Nothing is scheduled until John approves it.
+
+> Threads dropped on 2026-12-08: the engine makes Pinterest pins only. Leave `threads` empty in week files.
+
+## 1. Keywords (before writing anything)
+- Pull Pinterest's related searches for each topic (TinyFish on `pinterest.com/search/pins/?q=...`, the guide chips at the top).
+- John checks volume and trend in AskTrends. Only keywords he OKs are used.
+- `canva pin templates` alone brings up badge/button pins; don't lead with it.
+
+## 2. Pick the mix
+- Follow `keywords.json` → `priority`: about 70% of the week's pins on tier 1 (highest buyer intent), 20% tier 2, 10% tier 3.
+- Most pins sell a paid product; the free checklist is a small share.
+- Several fresh designs per tier-1 keyword each week (new colours, layouts and angles), never a copy of an earlier pin.
+
+## Fresh pins (what Pinterest counts as new)
+Pinterest judges freshness by the finished image: a design it has never seen. A new design pointing at a product page we've pinned before is fresh. These are NOT fresh and are never done:
+- re-saving an old pin to another board,
+- the same design with a new title, description or keywords,
+- the same design with small tweaks (one word changed, a moved headline, only the colours swapped).
+A design doesn't have to be 100% new: the same layout with new words (and ideally new colours) is mostly different and counts.
+The engine enforces it (`engine/fresh.py`, every build):
+- every new design is compared with every pin already published (`history/pins.json`) and with the rest of the week; a near-copy fails (one word changed, or only the colours swapped); a design that is mostly different passes, including the same layout with new words;
+- a title or description used on any earlier pin fails;
+- each pin has its own `when` date, and each product link gets at most 3 pins in any 7 days and never on back-to-back days (`max_pins_per_link_per_week`, `same_link_gap_days` in config), across weeks;
+- `publish.py` adds each published pin to the history, so next week is checked against it.
+Product pages solve one problem, so people save about one pin from each; too many pins to one link can look like spam. To reach 3 pins a day we need about 7 links (new free products, the store page, Medium articles, the Automation Guide).
+
+## 3. Write the week (`weeks/<date>.json`)
+Copy the shape of an earlier week. For each pin:
+- `design`: one of the 7 styles (`bold`, `hook`, `pack`, `editorial`, `myth` = myth vs fact, `steps` = 3 numbered steps, `ba` = before/after), a fresh colour/layout every pin, no two neighbours alike.
+- Glance test: a stranger scrolling past must understand the problem and the fix in one look. No vague or clever-only phrases.
+- Problem AND solution on the design and in the title. Title, description, design and link all tell the same story.
+- `title`: main keyword + problem inside the first ~40 characters (what shows in the feed), ending on a whole word.
+- `description`: first sentence states problem + solution in 50 characters or less (what shows before "... more"); the rest can be longer and uses the other keywords naturally.
+- `link`: the product page that delivers what the pin promises (must be in `config.json` `allowed_links`).
+- `board`: a board name from `config.json` `boards`. `alt`: describe the design in a sentence.
+- `when`: date and time it posts (`2026-12-08 19:40`, Toronto time). Vary the times; per link at most 3 a week, never on back-to-back days.
+- Threads posts: short, problem first, soft; never "in my bio"; no Pinterest-account mentions.
+- Standing rules: no Etsy, no "free tools only", no time or income claims, no repeated wording, say "design" not "picture".
+
+## 4. Build and review
+```
+pip install -r requirements.txt   # once per session; needs Chrome/Chromium
+python engine/build.py weeks/<date>.json
+```
+- Draws every pin, measures it (fonts loaded, text sizes, text centred inside shapes, @handle clear of shapes, contrast),
+  checks every title/description/Threads post, and writes `out/<date>/review.html`.
+- Fix every FAIL. Look at every WARN with John. Open the review page in John's side panel after every change.
+
+## 5. Approve, publish, schedule
+- John approves -> set `"approved": true`.
+- `python engine/publish.py weeks/<date>.json` puts the approved images on the `images` branch (permanent links) and prints the post list.
+- Create each post in Buffer (Buffer connector): Pinterest posts are scheduled for their `when` (`customScheduled`, `dueAt` from the plan) and get the image + alt text, title, description as text, link and board; Threads posts get the text.
+- Read each post back (`get_post`) to confirm the image, board, link and time; save each `buffer_id` and time into the week file; commit and push.
+
+## Every day (automatic)
+- Buffer posts each pin at its set time and Threads posts from the queue.
+- `Morning check` (GitHub Actions) confirms every pin image and product link still loads; phone alert (ntfy) if not.

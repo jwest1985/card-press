@@ -1,0 +1,30 @@
+{
+ "timezone": "America/Toronto",
+ "buffer": {
+  "organization": "6aff0fe7278b8418e606868b",
+  "pinterest_channel": "6b0f18578541f09ecb0df8d9",
+  "threads_channel": "6b0f22958541f09ecb0ecc9b"
+ },
+ "boards": {
+  "How to Sell on Pinterest": "75716906174604868",
+  "Pinterest Affiliate Marketing": "75716906174604866",
+  "Pinterest Business Account": "75716906174605056",
+  "Pinterest Marketing Strategy": "75716906174604869",
+  "Pinterest Marketing Tips": "75716906174604871",
+  "Pinterest Pin Design": "75716906174605055",
+  "Pinterest Pin Templates": "75716906174605054",
+  "Pinterest SEO": "75716906174604870",
+  "Pinterest for Business": "75716906174604873"
+ },
+ "allowed_links": [
+  "https://payhip.com/b/UaXtD",
+  "https://payhip.com/b/EKT5B",
+  "https://payhip.com/b/PBudZ",
+  "https://payhip.com/b/GXURd",
+  "https://payhip.com/b/IYE6t"
+ ],
+ "handle": "@pinswithjohn",
+ "same_link_gap_days": 2,
+ "max_pins_per_link_per_week": 3,
+ "threads_enabled": false
+}

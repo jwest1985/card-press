@@ -1,0 +1,31 @@
+{
+ "week": "draft-affiliate",
+ "approved": false,
+ "note": "a4 held for week 2 (a1-a3 moved into week 1).",
+ "pins": [
+  {
+   "id": "a4",
+   "design": {
+    "style": "pack",
+    "bg": "#1C2A44",
+    "mosaic": "NIGHT",
+    "fill": "#F4EEE6",
+    "num": "0",
+    "title": "CLICKS ON\nYOUR PIN?",
+    "sub": "find keywords\npeople search",
+    "ink": "#1C2A44",
+    "sub_ink": "#2346A0"
+   },
+   "title": "0 Clicks? Pinterest Affiliate Marketing Keywords People Search",
+   "description": "Zero clicks? Use keywords people search. Pins can get views and saves and still send nobody to your link when their keywords don't match what people look for. The Pinterest Keyword Tracker shows you where Pinterest's own search numbers are, scores each keyword and flags your top picks. Then you log every pin's clicks to see what works. Pinterest SEO without the hype.",
+   "alt": "A grid of navy and gold pin designs with a cream circle in the middle that says \"0 clicks on your pin? Find keywords people search.\"",
+   "link": "https://payhip.com/b/EKT5B",
+   "board": "Pinterest Affiliate Marketing",
+   "keywords": [
+    "pinterest affiliate marketing",
+    "pinterest seo"
+   ]
+  }
+ ],
+ "threads": []
+}

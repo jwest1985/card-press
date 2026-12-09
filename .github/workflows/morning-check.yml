@@ -1,0 +1,23 @@
+name: Morning check
+
+on:
+  schedule:
+    - cron: "3 12 * * *"   # about 7 AM Toronto time (winter); a missed run is harmless
+  workflow_dispatch:       # the outside timer (cron-job.org) can start it too
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check every pin image and product link still loads
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python engine/morning_check.py
