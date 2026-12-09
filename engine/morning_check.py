@@ -5,19 +5,35 @@ Needs the NTFY_TOPIC secret. Reads nothing private and changes nothing.
 import glob
 import json
 import os
+import urllib.error
 import urllib.request
 from datetime import date, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-def loads(url):
-    req = urllib.request.Request(url, method="GET", headers={"User-Agent": "Mozilla/5.0 (pin check)"})
+def status(url):
+    """HTTP status code, or 0 if the site couldn't be reached at all."""
+    req = urllib.request.Request(url, method="GET", headers={
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+        "Accept": "text/html,image/png,*/*"})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
-            return r.status == 200
+            return r.status
+    except urllib.error.HTTPError as e:
+        return e.code
     except Exception:
-        return False
+        return 0
+
+
+def loads(url):
+    code = status(url)
+    print(f"  {code}  {url}")
+    if "raw.githubusercontent.com" in url:
+        return code == 200          # our own pin images must load
+    # shops often refuse automated visitors (403, 429) even when the page is fine for people:
+    # only a page that is really gone (404, 410) or a site that can't be reached counts as broken
+    return code not in (0, 404, 410)
 
 
 def main():
