@@ -1,6 +1,6 @@
 {
  "week": "2026-12-07",
- "approved": false,
+ "approved": true,
  "note": "35 pins, Dec 10-26: 5 product links, each about 3 times a week, never on back-to-back days.",
  "pins": [
   {
@@ -45,7 +45,8 @@
     "pinterest pin templates",
     "pinterest templates"
    ],
-   "when": "2026-12-10 09:10"
+   "when": "2026-12-10 09:10",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-p1.png"
   },
   {
    "id": "h1",
@@ -69,7 +70,8 @@
    "keywords": [
     "pinterest pin ideas"
    ],
-   "when": "2026-12-10 19:15"
+   "when": "2026-12-10 19:15",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-h1.png"
   },
   {
    "id": "s1",
@@ -96,7 +98,8 @@
    "keywords": [
     "pinterest seo"
    ],
-   "when": "2026-12-11 09:10"
+   "when": "2026-12-11 09:10",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-s1.png"
   },
   {
    "id": "c1",
@@ -120,7 +123,8 @@
    "keywords": [
     "how to sell on pinterest"
    ],
-   "when": "2026-12-11 13:45"
+   "when": "2026-12-11 13:45",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-c1.png"
   },
   {
    "id": "p2",
@@ -145,7 +149,8 @@
     "pinterest pin design",
     "pinterest pin templates"
    ],
-   "when": "2026-12-12 14:50"
+   "when": "2026-12-12 14:50",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-p2.png"
   },
   {
    "id": "f1",
@@ -172,7 +177,8 @@
    "keywords": [
     "pinterest seo tips"
    ],
-   "when": "2026-12-12 20:50"
+   "when": "2026-12-12 20:50",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-f1.png"
   },
   {
    "id": "h2",
@@ -199,7 +205,8 @@
    "keywords": [
     "pinterest pin ideas"
    ],
-   "when": "2026-12-13 09:10"
+   "when": "2026-12-13 09:10",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-h2.png"
   },
   {
    "id": "k2",
@@ -228,7 +235,8 @@
    "keywords": [
     "how to sell on pinterest"
    ],
-   "when": "2026-12-13 10:20"
+   "when": "2026-12-13 10:20",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-k2.png"
   },
   {
    "id": "f2",
@@ -257,7 +265,8 @@
    "keywords": [
     "pinterest keyword research"
    ],
-   "when": "2026-12-14 11:35"
+   "when": "2026-12-14 11:35",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-f2.png"
   },
   {
    "id": "s3",
@@ -285,7 +294,8 @@
    "keywords": [
     "pinterest pin design"
    ],
-   "when": "2026-12-14 13:20"
+   "when": "2026-12-14 13:20",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-s3.png"
   },
   {
    "id": "c3",
@@ -312,7 +322,8 @@
    "keywords": [
     "pinterest business account"
    ],
-   "when": "2026-12-14 20:15"
+   "when": "2026-12-14 20:15",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-c3.png"
   },
   {
    "id": "h3",
@@ -341,7 +352,8 @@
    "keywords": [
     "pinterest pin design ideas"
    ],
-   "when": "2026-12-15 13:05"
+   "when": "2026-12-15 13:05",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-h3.png"
   },
   {
    "id": "k3",
@@ -380,7 +392,8 @@
    "keywords": [
     "pinterest analytics"
    ],
-   "when": "2026-12-15 20:40"
+   "when": "2026-12-15 20:40",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-k3.png"
   },
   {
    "id": "s2",
@@ -409,7 +422,8 @@
    "keywords": [
     "pinterest for business"
    ],
-   "when": "2026-12-16 09:35"
+   "when": "2026-12-16 09:35",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-s2.png"
   },
   {
    "id": "f3",
@@ -448,7 +462,8 @@
    "keywords": [
     "pinterest seo keywords"
    ],
-   "when": "2026-12-16 15:40"
+   "when": "2026-12-16 15:40",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-f3.png"
   },
   {
    "id": "t7",
@@ -481,7 +496,8 @@
    "keywords": [
     "pinterest pin templates"
    ],
-   "when": "2026-12-17 15:10"
+   "when": "2026-12-17 15:10",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-t7.png"
   },
   {
    "id": "h7",
@@ -506,7 +522,8 @@
    "keywords": [
     "pinterest pin ideas"
    ],
-   "when": "2026-12-17 19:15"
+   "when": "2026-12-17 19:15",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-h7.png"
   },
   {
    "id": "a1",
@@ -531,7 +548,8 @@
     "pinterest seo",
     "pinterest affiliate marketing"
    ],
-   "when": "2026-12-18 10:05"
+   "when": "2026-12-18 10:05",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-a1.png"
   },
   {
    "id": "c2",
@@ -570,7 +588,8 @@
    "keywords": [
     "pinterest marketing strategy"
    ],
-   "when": "2026-12-18 19:25"
+   "when": "2026-12-18 19:25",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-c2.png"
   },
   {
    "id": "p3",
@@ -594,7 +613,8 @@
     "pinterest pin templates",
     "pinterest templates"
    ],
-   "when": "2026-12-19 09:50"
+   "when": "2026-12-19 09:50",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-p3.png"
   },
   {
    "id": "f4",
@@ -618,7 +638,8 @@
    "keywords": [
     "pinterest seo tips"
    ],
-   "when": "2026-12-19 20:50"
+   "when": "2026-12-19 20:50",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-f4.png"
   },
   {
    "id": "h6",
@@ -651,7 +672,8 @@
    "keywords": [
     "pinterest pin ideas"
    ],
-   "when": "2026-12-20 09:10"
+   "when": "2026-12-20 09:10",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-h6.png"
   },
   {
    "id": "a2",
@@ -695,7 +717,8 @@
     "pinterest affiliate marketing",
     "pinterest seo"
    ],
-   "when": "2026-12-20 14:05"
+   "when": "2026-12-20 14:05",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-a2.png"
   },
   {
    "id": "f7",
@@ -722,7 +745,8 @@
    "keywords": [
     "pinterest seo tips"
    ],
-   "when": "2026-12-21 11:35"
+   "when": "2026-12-21 11:35",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-f7.png"
   },
   {
    "id": "p4",
@@ -766,7 +790,8 @@
     "pinterest marketing tips",
     "pinterest pin templates"
    ],
-   "when": "2026-12-21 19:55"
+   "when": "2026-12-21 19:55",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-p4.png"
   },
   {
    "id": "a3",
@@ -804,7 +829,8 @@
     "pinterest affiliate marketing",
     "pinterest business account"
    ],
-   "when": "2026-12-21 20:30"
+   "when": "2026-12-21 20:30",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-a3.png"
   },
   {
    "id": "k4",
@@ -837,7 +863,8 @@
    "keywords": [
     "pinterest seo"
    ],
-   "when": "2026-12-22 10:40"
+   "when": "2026-12-22 10:40",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-k4.png"
   },
   {
    "id": "h5",
@@ -876,7 +903,8 @@
    "keywords": [
     "pinterest content ideas"
    ],
-   "when": "2026-12-22 13:05"
+   "when": "2026-12-22 13:05",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-h5.png"
   },
   {
    "id": "c4",
@@ -899,7 +927,8 @@
    "keywords": [
     "how to sell on pinterest"
    ],
-   "when": "2026-12-23 14:25"
+   "when": "2026-12-23 14:25",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-c4.png"
   },
   {
    "id": "f5",
@@ -932,7 +961,8 @@
    "keywords": [
     "pinterest seo keywords"
    ],
-   "when": "2026-12-23 15:40"
+   "when": "2026-12-23 15:40",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-f5.png"
   },
   {
    "id": "p5",
@@ -957,7 +987,8 @@
     "pinterest pin ideas",
     "pinterest pin templates"
    ],
-   "when": "2026-12-24 13:50"
+   "when": "2026-12-24 13:50",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-p5.png"
   },
   {
    "id": "h4",
@@ -980,7 +1011,8 @@
    "keywords": [
     "pinterest pin ideas"
    ],
-   "when": "2026-12-24 19:15"
+   "when": "2026-12-24 19:15",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-h4.png"
   },
   {
    "id": "c5",
@@ -1013,7 +1045,8 @@
    "keywords": [
     "pinterest marketing strategy"
    ],
-   "when": "2026-12-25 09:15"
+   "when": "2026-12-25 09:15",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-c5.png"
   },
   {
    "id": "k1",
@@ -1038,7 +1071,8 @@
    "keywords": [
     "pinterest traffic"
    ],
-   "when": "2026-12-25 20:20"
+   "when": "2026-12-25 20:20",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-k1.png"
   },
   {
    "id": "f6",
@@ -1077,7 +1111,8 @@
    "keywords": [
     "pinterest keyword research"
    ],
-   "when": "2026-12-26 20:50"
+   "when": "2026-12-26 20:50",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-f6.png"
   }
  ],
  "threads": []

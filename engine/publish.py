@@ -67,7 +67,7 @@ def main(path):
     if added:
         git("add", *added, cwd=tmp)
         git("-c", "user.name=pin-bot", "-c", "user.email=pin-bot@users.noreply.github.com", "commit", "-qm",
-            f"images for {week['week']}", cwd=tmp)
+            f"images for {week['week']}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_011j9kNW2u9igwmonLJQtpQR", cwd=tmp)
         git("push", "-q", "origin", "images", cwd=tmp)
     shutil.rmtree(tmp, ignore_errors=True)
     with open(path, "w", encoding="utf-8") as f:
