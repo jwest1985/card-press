@@ -123,11 +123,26 @@ def ngrams(text, n=5):
     return {" ".join(w[i:i + n]) for i in range(len(w) - n + 1)}
 
 
+MARKERS = (b"c2pa", b"jumb", b"XML:com.adobe.xmp", b"DigitalSourceType", b"trainedAlgorithmicMedia", b"Iptc4xmp")
+
+
+def ai_markers(png):
+    """Pinterest reads IPTC/XMP and C2PA metadata to label pins as AI-made. Our pins are drawn by code,
+    so their files must carry no such metadata at all."""
+    data = open(png, "rb").read()
+    return [m.decode() for m in MARKERS if m in data]
+
+
 def check_week(week, reports, config):
     issues = []
 
     def add(item, level, msg):
         issues.append({"item": item, "level": level, "msg": msg})
+
+    for pid, r in reports.items():
+        found = ai_markers(r["png"]) if r.get("png") else []
+        if found:
+            add(pid, "fail", f"image file carries AI/edit metadata ({', '.join(found)}): Pinterest may label it AI modified")
 
     allowed = set(config.get("allowed_links", []))
     boards = config.get("boards", {})
