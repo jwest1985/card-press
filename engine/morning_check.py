@@ -36,6 +36,14 @@ def main():
     for b in broken:
         print("BROKEN:", b)
     topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if os.environ.get("TEST_ALERT") == "true":
+        if not topic:
+            raise SystemExit("NTFY_TOPIC secret is missing")
+        req = urllib.request.Request(f"https://ntfy.sh/{topic}", method="POST",
+                                     data=f"Test alert. Pin checks are set up: {len(urls)} links checked, {len(broken)} broken.".encode(),
+                                     headers={"Title": "Pin checks: test alert", "Tags": "white_check_mark"})
+        urllib.request.urlopen(req, timeout=15).read()
+        print("test alert sent")
     if broken and topic:
         body = "\n".join(broken[:12])
         req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body.encode(), method="POST",
