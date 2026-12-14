@@ -4,6 +4,12 @@ Everything about a week lives in one file: `weeks/<monday date>.json`. Nothing i
 
 > Threads dropped on 2026-12-08: the engine makes Pinterest pins only. Leave `threads` empty in week files.
 
+## 0. Board check (before every new batch)
+- John opens his Pinterest profile in his browser and we look at every board together: how many of his own pins each one has.
+- He no longer saves other people's pins (Dec 14, 2026); boards are filled with his own pins.
+- Main keywords come first: pins for the highest-traffic keywords that match buyer intent are the priority. Thin boards get filled after that, never at the cost of the main keywords.
+- A pin goes on a board only if its keyword, title, description and product page all match that board's intent. Pins are never moved to a board just to even out the numbers; thin boards get new pins written for their own keyword.
+
 ## 1. Keywords (before writing anything)
 - Pull Pinterest's related searches for each topic (TinyFish on `pinterest.com/search/pins/?q=...`, the guide chips at the top).
 - John checks volume and trend in AskTrends. Only keywords he OKs are used.
