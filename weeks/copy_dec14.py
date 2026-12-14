@@ -134,7 +134,7 @@ COPY = {
 "ck8": ("A Pinterest\nAccount Buyers\nCan Trust",
         "Pinterest business account details are what buyers see before they click. Use your name or brand, a clear photo, a short About section and a claimed website. The free Pinterest Setup Checklist covers each one."),
 "ks7": ("Let Pinterest\nSearch Find Your\nKeywords",
-        "Pinterest keyword research can start right in the search bar. Type your idea and write down the suggestions that drop down, because they come from what people search. Write them down in the free Pinterest Keyword Starter Sheet."),
+        "Pinterest keyword research can start right in the search bar. Type your idea and look at the suggestions that drop down, because they come from what people search. Write them down in the free Pinterest Keyword Starter Sheet."),
 "tp8": ("50 Headlines and\n25 Pin Designs",
         "Pinterest content ideas come easier with a design and a headline ready to go. The 25 Canva Pin Templates come with a swipe file of 50 fill-in headlines, so every pin starts half done. Made for sellers."),
 "hc9": ("Pin Titles\nPeople Find\nin Search",

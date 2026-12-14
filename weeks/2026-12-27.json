@@ -1,6 +1,6 @@
 {
  "week": "2026-12-27",
- "approved": false,
+ "approved": true,
  "note": "Batch 2 (built Dec 14): clean style, waiting for approval.",
  "pins": [
   {
@@ -42,7 +42,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt1.png"
   },
   {
    "id": "hc1",
@@ -82,7 +83,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc1.png"
   },
   {
    "id": "tp1",
@@ -127,7 +129,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp1.png"
   },
   {
    "id": "ck1",
@@ -170,7 +173,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck1.png"
   },
   {
    "id": "kt2",
@@ -215,7 +219,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt2.png"
   },
   {
    "id": "hc2",
@@ -259,7 +264,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc2.png"
   },
   {
    "id": "ck2",
@@ -309,7 +315,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck2.png"
   },
   {
    "id": "ks1",
@@ -348,7 +355,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ks1.png"
   },
   {
    "id": "tp2",
@@ -388,7 +396,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp2.png"
   },
   {
    "id": "hc3",
@@ -427,7 +436,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc3.png"
   },
   {
    "id": "kt3",
@@ -472,7 +482,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt3.png"
   },
   {
    "id": "ck3",
@@ -516,7 +527,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck3.png"
   },
   {
    "id": "tp3",
@@ -575,7 +587,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp3.png"
   },
   {
    "id": "ks2",
@@ -615,7 +628,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ks2.png"
   },
   {
    "id": "kt4",
@@ -660,7 +674,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt4.png"
   },
   {
    "id": "hc4",
@@ -700,7 +715,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc4.png"
   },
   {
    "id": "tp4",
@@ -766,7 +782,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp4.png"
   },
   {
    "id": "ck4",
@@ -817,7 +834,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck4.png"
   },
   {
    "id": "ks3",
@@ -858,7 +876,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ks3.png"
   },
   {
    "id": "kt5",
@@ -907,7 +926,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt5.png"
   },
   {
    "id": "hc5",
@@ -946,7 +966,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc5.png"
   },
   {
    "id": "ck5",
@@ -989,7 +1010,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck5.png"
   },
   {
    "id": "ks4",
@@ -1028,7 +1050,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ks4.png"
   },
   {
    "id": "tp5",
@@ -1087,7 +1110,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp5.png"
   },
   {
    "id": "hc6",
@@ -1130,7 +1154,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc6.png"
   },
   {
    "id": "kt6",
@@ -1175,7 +1200,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt6.png"
   },
   {
    "id": "ck6",
@@ -1218,7 +1244,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck6.png"
   },
   {
    "id": "tp6",
@@ -1260,7 +1287,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp6.png"
   },
   {
    "id": "ks5",
@@ -1308,7 +1336,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ks5.png"
   },
   {
    "id": "kt7",
@@ -1351,7 +1380,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt7.png"
   },
   {
    "id": "hc7",
@@ -1395,7 +1425,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc7.png"
   },
   {
    "id": "tp7",
@@ -1453,7 +1484,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp7.png"
   },
   {
    "id": "ck7",
@@ -1496,7 +1528,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck7.png"
   },
   {
    "id": "ks6",
@@ -1537,7 +1570,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ks6.png"
   },
   {
    "id": "kt8",
@@ -1581,7 +1615,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt8.png"
   },
   {
    "id": "hc8",
@@ -1621,7 +1656,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc8.png"
   },
   {
    "id": "ck8",
@@ -1665,7 +1701,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck8.png"
   },
   {
    "id": "ks7",
@@ -1676,7 +1713,7 @@
     "pinterest keyword research"
    ],
    "title": "Pinterest Keyword Research Using Pinterest Search (Free Sheet)",
-   "description": "Pinterest keyword research can start right in the search bar. Type your idea and write down the suggestions that drop down, because they come from what people search. Write them down in the free Pinterest Keyword Starter Sheet.",
+   "description": "Pinterest keyword research can start right in the search bar. Type your idea and look at the suggestions that drop down, because they come from what people search. Write them down in the free Pinterest Keyword Starter Sheet.",
    "alt": "Steps 1 and 2 and the keyword worksheet from the free Pinterest Keyword Starter Sheet, open like a booklet.",
    "design": {
     "style": "cl_b2_ks7",
@@ -1708,7 +1745,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ks7.png"
   },
   {
    "id": "tp8",
@@ -1771,7 +1809,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp8.png"
   },
   {
    "id": "hc9",
@@ -1811,7 +1850,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc9.png"
   },
   {
    "id": "kt9",
@@ -1850,7 +1890,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt9.png"
   },
   {
    "id": "ck9",
@@ -1893,7 +1934,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck9.png"
   },
   {
    "id": "tp9",
@@ -1936,7 +1978,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp9.png"
   },
   {
    "id": "ks8",
@@ -1976,7 +2019,8 @@
     "auto": 1,
     "read": 1,
     "match": 1
-   }
+   },
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ks8.png"
   }
  ],
  "threads": []
