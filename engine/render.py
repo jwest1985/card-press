@@ -52,7 +52,7 @@ FONTS_JS = r"""
 async () => {
   await document.fonts.ready;
   const used = new Set();
-  for (const el of document.querySelectorAll('#pin *')) {
+  for (const el of document.querySelectorAll('#pin *:not(script):not(style):not(svg *)')) {
     const f = getComputedStyle(el).fontFamily.split(',')[0].replace(/["']/g, '').trim();
     if (el.childNodes.length && [...el.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())) used.add(f);
   }
@@ -73,14 +73,22 @@ CENTER_JS = r"""
 
 MIN_SIZE_JS = r"""
 () => {
-  let smallest = 999, where = '';
-  for (const el of document.querySelectorAll('#pin *')) {
+  let smallest = 999, where = '', psmall = 999, pwhere = '', prod = [];
+  for (const el of document.querySelectorAll('#pin *:not(script):not(style):not(svg *)')) {
     const own = [...el.childNodes].some(n => n.nodeType === 3 && n.textContent.trim());
     if (!own) continue;
+    if (el.closest('.product')) {   // product text: count it and measure its real on-pin size after scaling
+      const rr = el.getBoundingClientRect(), fs = parseFloat(getComputedStyle(el).fontSize);
+      const k = el.offsetHeight ? rr.height / el.offsetHeight : 1;
+      const eff = fs * k;
+      prod.push(eff);
+      if (eff < psmall) { psmall = eff; pwhere = el.textContent.trim().slice(0, 30); }
+      continue;
+    }
     const s = parseFloat(getComputedStyle(el).fontSize);
     if (s < smallest) { smallest = s; where = el.textContent.trim().slice(0, 30); }
   }
-  return {smallest, where};
+  return {smallest, where, product_smallest: Math.round(psmall), product_where: pwhere, product_lines: prod.length};
 }
 """
 

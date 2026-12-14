@@ -1,0 +1,152 @@
+{
+ "_about": "What each product page actually gives the buyer. consistency.py checks every pin's design, title, description and alt text against this. Change it only when the product itself changes.",
+ "https://payhip.com/b/IYE6t": {
+  "name": "Pinterest Keyword Starter Sheet",
+  "free": true,
+  "is": [
+   "worksheet",
+   "sheet",
+   "starter sheet"
+  ],
+  "topic": [
+   "keyword",
+   "keywords"
+  ],
+  "numbers": [
+   4,
+   12,
+   2
+  ],
+  "facts": "2-page PDF: 4 steps to find keywords people search on Pinterest, a fill-in worksheet with 12 rows",
+  "assets": [
+   "kss-1.png",
+   "kss-2.png",
+   "kss-cover.png"
+  ]
+ },
+ "https://payhip.com/b/GXURd": {
+  "name": "Pin Headline Cheat Sheet",
+  "free": true,
+  "is": [
+   "cheat sheet",
+   "sheet"
+  ],
+  "topic": [
+   "headline",
+   "headlines",
+   "title",
+   "titles"
+  ],
+  "numbers": [
+   5,
+   10,
+   2,
+   50,
+   25,
+   40
+  ],
+  "facts": "2-page PDF: 5 headline rules, 10 fill-in headlines each with an example",
+  "assets": [
+   "hcs-1.png",
+   "hcs-2.png",
+   "hcs-cover.png"
+  ]
+ },
+ "https://payhip.com/b/PBudZ": {
+  "name": "Pinterest Setup Checklist",
+  "free": true,
+  "is": [
+   "checklist"
+  ],
+  "topic": [
+   "setup",
+   "set up",
+   "account",
+   "boards",
+   "keywords"
+  ],
+  "numbers": [
+   5,
+   10,
+   20,
+   8,
+   1000,
+   1500
+  ],
+  "facts": "PDF checklist in 5 sections (business account, keywords, boards, pins, routine); desktop PDF plus a phone version",
+  "assets": [
+   "chk-1.png",
+   "chk-2.png",
+   "chk-3.png",
+   "chk-cover.png",
+   "chkm-1.png",
+   "chkm-2.png",
+   "chkm-3.png"
+  ]
+ },
+ "https://payhip.com/b/EKT5B": {
+  "name": "Pinterest Keyword Tracker",
+  "free": false,
+  "is": [
+   "tracker",
+   "spreadsheet"
+  ],
+  "topic": [
+   "keyword",
+   "keywords",
+   "clicks"
+  ],
+  "numbers": [
+   11
+  ],
+  "facts": "Excel file (.xlsx) that opens in Google Sheets, ready for your own keywords with one example row; scores keywords, marks top picks, logs clicks per pin; 11-page Quick-Start Guide",
+  "assets": [
+   "tracker-table.png",
+   "trk-cover.png",
+   "trk-inside.png",
+   "trk-start.png",
+   "trkg-01.png",
+   "trkg-08.png",
+   "trkg-10.png",
+   "trkg-11.png"
+  ]
+ },
+ "https://payhip.com/b/UaXtD": {
+  "name": "25 Canva Pin Templates + 50-Headline Swipe File",
+  "free": false,
+  "is": [
+   "templates",
+   "template"
+  ],
+  "topic": [
+   "template",
+   "templates",
+   "headline",
+   "headlines",
+   "pin",
+   "pins"
+  ],
+  "numbers": [
+   25,
+   50,
+   8
+  ],
+  "facts": "25 editable Canva Pinterest pin templates and a swipe file of 50 fill-in headlines; free Canva account is enough; 8-page PDF",
+  "assets": [
+   "templates-grid.png",
+   "templates-grid2.png",
+   "tpl-cover.png",
+   "tpl-guide.png",
+   "tpl-p01.png",
+   "tpl-p03.png",
+   "tpl-p08.png",
+   "tpl-p10.png",
+   "tpl-p14.png",
+   "tpl-p17.png",
+   "tpl-p20.png",
+   "tpl-p25.png",
+   "tpl-swipe.png",
+   "tpl-g05.png"
+  ]
+ }
+}

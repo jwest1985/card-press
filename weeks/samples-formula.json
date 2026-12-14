@@ -1,0 +1,120 @@
+{
+ "week": "samples-formula",
+ "pins": [
+  {
+   "id": "s1",
+   "link": "https://payhip.com/b/IYE6t",
+   "board": "Pinterest SEO",
+   "when": "2027-01-05 11:35",
+   "title": "Pinterest Keyword Research Worksheet: Find Keywords People Search",
+   "description": "Free Pinterest keyword research worksheet. Find the keywords your buyers search in 4 simple steps using Pinterest search, then fill in the worksheet with up to 12 keyword ideas and keep the ones that fit what you sell.",
+   "keywords": [
+    "pinterest keyword research worksheet"
+   ],
+   "alt": "Two pages of the free Pinterest Keyword Starter Sheet, showing 4 steps to find keywords and a fill-in keyword worksheet.",
+   "design": {
+    "style": "pages_fan",
+    "head": "Find keywords\nbuyers search",
+    "accent": "buyers search",
+    "page1": "kss-1.png",
+    "page2": "kss-2.png",
+    "proof": "4 steps + a fill-in worksheet",
+    "cta": "Get the free sheet"
+   }
+  },
+  {
+   "id": "s2",
+   "link": "https://payhip.com/b/UaXtD",
+   "board": "Pinterest Pin Templates",
+   "when": "2027-01-06 13:20",
+   "title": "25 Canva Pinterest Pin Templates + 50 Headlines for Sellers",
+   "description": "25 Canva Pinterest pin templates for sellers. Each one has a big, clear headline people can read at a glance, plus you get a swipe file of 50 fill-in headlines to put on them. A free Canva account is all you need.",
+   "keywords": [
+    "canva pinterest pin templates"
+   ],
+   "alt": "A tablet showing a grid of the 25 Canva Pinterest pin templates, each with a big, clear headline.",
+   "design": {
+    "style": "tablet_grid",
+    "head": "Pins people can\nread at a glance",
+    "accent": "at a glance",
+    "grid": "templates-grid2.png",
+    "proof": "25 templates + 50 headlines",
+    "cta": "See the templates"
+   }
+  },
+  {
+   "id": "s3",
+   "link": "https://payhip.com/b/PBudZ",
+   "board": "Pinterest for Business",
+   "when": "2027-01-07 20:15",
+   "title": "Free Pinterest Setup Checklist for Sellers (Desktop + Phone PDF)",
+   "description": "Free Pinterest setup checklist for sellers. Set up your account in the right order: 5 sections take you from your business account to keywords, boards, pins and a simple routine. Desktop PDF plus a phone version.",
+   "keywords": [
+    "pinterest setup checklist"
+   ],
+   "alt": "The free Pinterest Setup Checklist shown as a desktop PDF page and on a phone screen.",
+   "design": {
+    "style": "desk_phone",
+    "head": "Set up Pinterest\nin the right order",
+    "accent": "right order",
+    "desktop": "chk-1.png",
+    "phone": "chkm-1.png",
+    "proof": "5 sections · desktop + phone PDF",
+    "cta": "Get the free checklist"
+   }
+  },
+  {
+   "id": "s4",
+   "link": "https://payhip.com/b/GXURd",
+   "board": "Pinterest Pin Design",
+   "when": "2027-01-08 13:05",
+   "title": "Pinterest Pin Title Ideas: Copy 10 Fill-In Headlines (Free)",
+   "description": "Pinterest pin title ideas you can copy. Get 10 fill-in headlines with a worked example for each: pick a pattern, then add your topic and keywords. This free cheat sheet also gives you 5 rules for headlines people can read.",
+   "keywords": [
+    "pinterest pin title ideas"
+   ],
+   "alt": "The page of the free Pin Headline Cheat Sheet listing 10 fill-in pin titles with an example for each.",
+   "design": {
+    "style": "page_zoom",
+    "head": "10 fill-in pin titles\nto copy",
+    "accent": "to copy",
+    "page": "hcs-2.png",
+    "crop": [
+     60,
+     40,
+     1385,
+     900
+    ],
+    "proof": "+ 5 headline rules, free",
+    "cta": "Get the free sheet"
+   }
+  },
+  {
+   "id": "s5",
+   "link": "https://payhip.com/b/EKT5B",
+   "board": "Pinterest SEO",
+   "when": "2027-01-09 20:40",
+   "title": "Pinterest Keyword Tracker Spreadsheet for Excel and Google Sheets",
+   "description": "Pinterest keyword tracker spreadsheet. See which keywords get clicks: score your keywords, mark your top picks and log each pin's clicks. Works in Excel and Google Sheets. Comes with a Quick-Start Guide with screenshots.",
+   "keywords": [
+    "pinterest keyword tracker"
+   ],
+   "alt": "A laptop showing the Pinterest Keyword Tracker spreadsheet, with monthly searches, trend, competition and top picks for each keyword.",
+   "design": {
+    "style": "laptop_sheet",
+    "head": "See which\nkeywords\nget clicks",
+    "accent": "get clicks",
+    "sheet": "tracker-table.png",
+    "crop": [
+     15,
+     40,
+     885,
+     385
+    ],
+    "proof": "Excel + Google Sheets,\nstep-by-step guide included",
+    "cta": "Get the tracker"
+   }
+  }
+ ],
+ "threads": []
+}

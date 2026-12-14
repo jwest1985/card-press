@@ -54,6 +54,9 @@ def contrast(c1, c2):
 def colour_pairs(d):
     """(text colour, background colour, what) for every piece of text on the design."""
     s = d["style"]
+    import layouts2
+    if s in layouts2.LAYOUTS:
+        return layouts2.LAYOUTS[s](d)[2]
     if s == "bold":
         out = [(d["ink"], d["bg"], "headline"), (d["accent"], d["bg"], "accent words")]
         if d.get("button"):
@@ -87,6 +90,9 @@ def colour_pairs(d):
 
 def design_text(d):
     s = d["style"]
+    import layouts2
+    if s in layouts2.LAYOUTS:
+        return layouts2.LAYOUTS[s](d)[3]
     if s == "bold":
         return " ".join(t for t, _ in d["lines"]) + " " + d.get("button", "")
     if s == "hook":
@@ -155,9 +161,19 @@ def check_week(week, reports, config):
             add(i, "warn", f"only '{seen_title(t)}' shows in the feed")
         if len(ds) > DESC_MAX:
             add(i, "fail", f"description is {len(ds)} characters (max {DESC_MAX})")
+        # Dec 14 owner rule: the description starts with the keyword and reads as natural sentences
+        kw0 = (p.get("keywords") or [""])[0].lower()
+        live = p.get("status") != "posted" and not p.get("posted")   # already on Pinterest: can't be changed
+        if live and kw0 and kw0 not in ds[:DESC_SEEN].lower():
+            add(i, "fail", f"description must start with its keyword '{kw0}' (within the first {DESC_SEEN} characters people see)")
         fs = first_sentence(ds)
-        if len(fs) > DESC_SEEN:
-            add(i, "fail", f"first sentence is {len(fs)} characters, so it's cut off before '... more' (keep it within {DESC_SEEN})")
+        if live and len(fs.split()) < 6:
+            add(i, "fail", f"first sentence '{fs}' is a fragment: write a natural sentence")
+        if live and len(fs) > 150:
+            add(i, "fail", f"first sentence is {len(fs)} characters: keep it under 150")
+        hw = len(p.get("design", {}).get("head", "").split())
+        if live and hw > 6:
+            add(i, "fail", f"headline is {hw} words: keep the hook short (6 words at most)")
         if len(p.get("alt", "")) == 0 or len(p.get("alt", "")) > ALT_MAX:
             add(i, "fail", "alt text missing or too long")
         if p.get("link") not in allowed:
@@ -191,6 +207,11 @@ def check_week(week, reports, config):
                 add(i, "fail", f"font {fam} didn't load")
         if r["smallest_text"]["smallest"] < MIN_TEXT:
             add(i, "fail", f"text '{r['smallest_text']['where']}' is {r['smallest_text']['smallest']}px (min {MIN_TEXT}px)")
+        st = r["smallest_text"]
+        if st.get("product_lines") and st.get("product_smallest", 999) < 26:
+            add(i, "fail", f"product text '{st.get('product_where')}' shows at {st.get('product_smallest')}px: too small to read (min 26px)")
+        if st.get("product_lines", 0) > 14:
+            add(i, "fail", f"product picture has {st['product_lines']} lines of text: too much small text (14 at most)")
         for f in r["fit"].values():
             if f.get("size", 999) < MIN_HEADLINE:
                 add(i, "fail", f"headline had to shrink to {f['size']}px to fit (min {MIN_HEADLINE}px): shorten the words")
@@ -203,7 +224,9 @@ def check_week(week, reports, config):
             add(i, "fail", f"@handle is {r['handle_gap']}px from the circle (needs 10px+)")
         for fg, bg, what in colour_pairs(p["design"]):
             c = contrast(fg, bg)
-            if c < 3.0:
+            if what in ("headline", "subline") and c < 7.0 and p.get("status") != "posted" and not p.get("posted"):   # owner rule Dec 14: no low-contrast text
+                add(i, "fail", f"{what} contrast {c:.1f}:1 blends into the background (needs 7:1 or more)")
+            elif c < 3.0:
                 add(i, "fail", f"{what} contrast {c:.1f}:1 is too low to read in the feed")
             elif c < 4.5:
                 add(i, "warn", f"{what} contrast {c:.1f}:1 (fine for big text, check it at feed size)")

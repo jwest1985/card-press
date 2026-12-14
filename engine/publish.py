@@ -14,7 +14,8 @@ import sys
 import tempfile
 
 sys.path.insert(0, HERE if 'HERE' in dir() else os.path.dirname(os.path.abspath(__file__)))
-import fresh  # noqa: E402
+import fresh
+import unique  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -42,6 +43,20 @@ def main(path):
     out = os.path.join(ROOT, "out", week["week"])
     report = json.load(open(os.path.join(out, "report.json"), encoding="utf-8"))
     fails = [i for i in report["issues"] if i["level"] == "fail"]
+    # MANDATORY TRIPLE CHECK (user rule, Dec 14, forever): no pin goes out unless all three checks are recorded at its current version
+    #   auto  = every automatic check in build.py passed
+    #   read  = the pin image was read like a human: the hook works, every line is plain, proper English, nothing covered or cut off
+    #   match = picture, headline, subline, title, description, alt text and product page all say the same thing
+    missing = []
+    for q in week["pins"]:
+        if q.get("status") == "posted" or q.get("posted"):
+            continue
+        c, v = q.get("checks", {}), q.get("v", 1)
+        gaps = [k for k in ("auto", "read", "match") if c.get(k) != v]
+        if gaps:
+            missing.append(f"{q['id']} ({'/'.join(gaps)})")
+    if missing:
+        sys.exit("Triple check not complete, nothing published: " + ", ".join(missing))
     if not week.get("approved"):
         sys.exit("This week isn't approved yet: set \"approved\": true once you've OK'd the review page.")
     if fails:
@@ -56,7 +71,8 @@ def main(path):
         git("remote", "add", "origin", origin, cwd=tmp)
     added = []
     for p in week["pins"]:
-        name = f"{week['week']}-{p['id']}.png"
+        v = p.get("v", 1)
+        name = f"{week['week']}-{p['id']}.png" if v == 1 else f"{week['week']}-{p['id']}-v{v}.png"  # never overwrite an old image
         dest = os.path.join(tmp, name)
         if os.path.exists(dest):
             print("already published:", name)
@@ -74,11 +90,17 @@ def main(path):
         json.dump(week, f, indent=1, ensure_ascii=False)
     print(f"published {len(added)} new image(s)")
     # remember these pins so every future pin is checked against them
-    fresh.record(week, {p["id"]: fresh.fingerprint(os.path.join(out, f"{p['id']}.png")) for p in week["pins"]})
+    prints = {p["id"]: fresh.fingerprint(os.path.join(out, f"{p['id']}.png")) for p in week["pins"]}
+    fresh.record(week, prints)
+    unique.record(week, prints, out)   # every design goes in the register for good
     cfg = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
     plan = []
     for p in week["pins"]:
         if p.get("buffer_id"):
+            if p.get("v", 1) > 1 and p.get("swapped_v") != p["v"]:   # redesigned: swap the image in the existing Buffer post
+                plan.append({"id": p["id"], "edit": p["buffer_id"], "image": p["image_url"], "alt": p["alt"],
+                             "title": p["title"], "link": p["link"], "board": cfg["boards"].get(p["board"], p["board"]),
+                             "dueAt": due_at(p["when"], cfg["timezone"])})
             continue
         plan.append({"id": p["id"], "channel": cfg["buffer"]["pinterest_channel"], "image": p["image_url"], "alt": p["alt"],
                      "title": p["title"], "text": p["description"], "link": p["link"],

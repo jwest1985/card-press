@@ -1,0 +1,134 @@
+{
+ "week": "samples-clean",
+ "approved": false,
+ "pins": [
+  {
+   "id": "t1",
+   "link": "https://payhip.com/b/UaXtD",
+   "board": "Pinterest Pin Templates",
+   "when": "2027-01-05 10:00",
+   "keywords": [
+    "pinterest pin templates"
+   ],
+   "title": "25 Canva Pinterest Pin Templates to Edit + 50 Fill-In Headlines",
+   "description": "Canva Pinterest pin templates to edit. Change the text, colours and photos on 25 designs made to be read in the feed, then add a headline from the 50 fill-in headlines included. A free Canva account is all you need.",
+   "alt": "A tablet showing nine of the 25 Canva Pinterest pin templates from the pack.",
+   "design": {
+    "style": "clean_tablet",
+    "head": "25 Canva Pin\nTemplates to Edit",
+    "sub": "Plus 50 fill-in headlines",
+    "cta": "See All 25",
+    "cards": [
+     "tpl-p01.png",
+     "tpl-p08.png",
+     "tpl-g05.png",
+     "tpl-p03.png",
+     "tpl-p14.png",
+     "tpl-p10.png",
+     "tpl-p20.png",
+     "tpl-p25.png",
+     "tpl-p17.png"
+    ]
+   }
+  },
+  {
+   "id": "h1",
+   "link": "https://payhip.com/b/GXURd",
+   "board": "Pinterest Pin Design",
+   "when": "2027-01-06 10:00",
+   "keywords": [
+    "pinterest pin ideas"
+   ],
+   "title": "Pinterest Pin Ideas: 10 Fill-In Headlines to Copy (Free Cheat Sheet)",
+   "description": "Pinterest pin ideas you can fill in. Pick one of 10 headline patterns, add what you sell and your keywords, and your headline is ready. Each pattern has an example, plus 5 headline rules. Free cheat sheet.",
+   "alt": "A card showing the first five of the 10 fill-in headlines from the free Pin Headline Cheat Sheet, each with an example.",
+   "design": {
+    "style": "clean_card",
+    "head": "10 Pin Headlines\nto Fill In",
+    "sub": "Free cheat sheet + examples",
+    "cta": "Get the Free Sheet",
+    "card_title": "10 fill-in headlines",
+    "source": "hcs-2.png",
+    "rows": [
+     [
+      "How to Get ___ Without ___",
+      "How to Get Found Without a Big Following"
+     ],
+     [
+      "[Number] Mistakes to Avoid With ___",
+      "7 Mistakes to Avoid With Affiliate Links"
+     ],
+     [
+      "The ___ Checklist",
+      "The Product Launch Checklist"
+     ],
+     [
+      "Your ___ isn't the problem. Your ___ is.",
+      "Your offer isn't the problem. Your headline is."
+     ],
+     [
+      "Stop guessing ___. Start with ___.",
+      "Stop guessing your price. Start with your buyer."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k1",
+   "link": "https://payhip.com/b/EKT5B",
+   "board": "Pinterest SEO",
+   "when": "2027-01-07 10:00",
+   "keywords": [
+    "pinterest keyword tracker"
+   ],
+   "title": "Pinterest Keyword Tracker for Excel and Google Sheets",
+   "description": "Pinterest keyword tracker spreadsheet. Add each keyword's monthly searches, trend and competition, and see your top picks marked for you. Log each pin's clicks to see what works. Includes an 11-page Quick-Start Guide.",
+   "alt": "A laptop showing the Pinterest Keyword Tracker spreadsheet with monthly searches, trend, competition and priority for each keyword.",
+   "design": {
+    "style": "clean_laptop",
+    "head": "Your Pinterest\nKeyword Tracker",
+    "sub": "See which keywords get clicks",
+    "cta": "Get the Tracker",
+    "source": "tracker-table.png",
+    "rows": [
+     [
+      "christmas decor ideas",
+      "3m-4m",
+      "Rising",
+      "Hard",
+      "Good"
+     ],
+     [
+      "digital planner template",
+      "10k-100k",
+      "Steady",
+      "Hard",
+      "Low"
+     ],
+     [
+      "digital planner stickers",
+      "1k-10k",
+      "Rising",
+      "Medium",
+      "Good"
+     ],
+     [
+      "budget planner printable",
+      "10k-100k",
+      "Rising",
+      "Medium",
+      "Top pick"
+     ],
+     [
+      "meal prep template",
+      "10k-100k",
+      "Steady",
+      "Easy",
+      "Top pick"
+     ]
+    ]
+   }
+  }
+ ],
+ "threads": []
+}

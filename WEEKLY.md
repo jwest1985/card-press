@@ -58,3 +58,24 @@ python engine/build.py weeks/<date>.json
 ## Every day (automatic)
 - Buffer posts each pin at its set time and Threads posts from the queue.
 - `Morning check` (GitHub Actions) confirms every pin image and product link still loads; phone alert (ntfy) if not.
+
+
+## HARD RULE (Dec 13, 2026): every design is 100% new
+No pin may look like, or reuse the layout or wording of, any design ever made: posted, scheduled, replaced or only
+shown as a sample. `engine/unique.py` checks every new pin against `history/designs.json` (the register of every
+design) and fails the build on any of these:
+- a layout (style) that has been used before: each layout in `engine/layouts2.py` is used once, ever
+- a look too close to any earlier design (image fingerprint), or the same background colour
+- any 3-word phrase from an earlier design, or several of the same words (product names like "keywords",
+  "worksheet", "Canva" are allowed, since every pin has to name what it's about)
+There is no override. A design that fails is scrapped and redrawn. New batches need brand-new layouts.
+
+## HARD RULE: every pin is one consistent post (Dec 13, 2026)
+The design, title, description, alt text and product page are one unit. If any piece fails, the whole pin fails
+and can't be published. `engine/consistency.py` runs on every build (publish.py refuses any build with a fail):
+- main keyword in the part of the title seen in the feed AND in the description's first sentence (under 50 characters)
+- the description, the title or pin, and the alt text all name the same product (from products.json)
+- the pin headline is about that product's topic
+- the pin shows that product's own images, never another product's
+- 'free' only on free products; no off-topic examples; 'keywords' not 'words'; no 'in my bio'
+- formula: about 220-character description, 20 words max on the pin, positive result-led headline

@@ -15,8 +15,10 @@ from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import checks  # noqa: E402
+import consistency  # noqa: E402
 import fresh  # noqa: E402
 import render  # noqa: E402
+import unique  # noqa: E402
 
 ROOT = os.path.dirname(HERE)
 e = html.escape
@@ -102,8 +104,10 @@ def main(path):
     out = os.path.join(ROOT, "out", week["week"])
     reports = render.render_all({p["id"]: p["design"] for p in week["pins"]}, out)
     issues = checks.check_week(week, reports, cfg)
-    fresh_issues, _ = fresh.check(week, reports, cfg.get('same_link_gap_days', 2), cfg.get('max_pins_per_link_per_week', 3))
+    issues += consistency.check(week)   # design, title, description and product must all match
+    fresh_issues, prints = fresh.check(week, reports, cfg.get('same_link_gap_days', 2), cfg.get('max_pins_per_link_per_week', 3))
     issues += fresh_issues
+    issues += unique.check(week, reports, prints)   # hard rule: every design 100% new
     with open(os.path.join(out, "review.html"), "w", encoding="utf-8") as f:
         f.write(review_page(week, reports, issues, cfg))
     with open(os.path.join(out, "report.json"), "w", encoding="utf-8") as f:

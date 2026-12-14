@@ -19,6 +19,24 @@ FACES = [  # (family, file, weight, style)
     ("DM Serif Display", "DMSerifDisplay-Regular.ttf", "400", "normal"),
     ("DM Serif Display", "DMSerifDisplay-Italic.ttf", "400", "italic"),
     ("Montserrat", "Montserrat.ttf", "100 900", "normal"),
+    ("Archivo Black", "ArchivoBlack-Regular.ttf", "400", "normal"),
+    ("Bitter", "Bitter.ttf", "100 900", "normal"),
+    ("Bitter", "Bitter-Italic.ttf", "100 900", "italic"),
+    ("Fira Sans", "FiraSans-Medium.ttf", "500", "normal"),
+    ("Fira Sans", "FiraSans-ExtraBold.ttf", "800", "normal"),
+    ("Fira Sans", "FiraSans-Black.ttf", "900", "normal"),
+    ("Crimson Text", "CrimsonText-Bold.ttf", "700", "normal"),
+    ("Crimson Text", "CrimsonText-Italic.ttf", "400", "italic"),
+    ("Gelasio", "Gelasio.ttf", "400 700", "normal"),
+    ("Gelasio", "Gelasio-Italic.ttf", "400 700", "italic"),
+    ("Anonymous Pro", "AnonymousPro-Bold.ttf", "700", "normal"),
+    ("Cardo", "Cardo-Bold.ttf", "700", "normal"),
+    ("Cardo", "Cardo-Italic.ttf", "400", "italic"),
+    ("Roboto", "Roboto.ttf", "100 900", "normal"),
+    ("Source Sans 3", "SourceSans3.ttf", "200 900", "normal"),
+    ("Inter", "Inter-Medium.otf", "500", "normal"),
+    ("Inter", "Inter-Bold.otf", "700", "normal"),
+    ("Inter", "Inter-Black.otf", "900", "normal"),
 ]
 
 
@@ -27,12 +45,18 @@ def _faces():
     out = []
     for fam, f, wt, st in FACES:
         b64 = base64.b64encode(open(os.path.join(FONTS, f), "rb").read()).decode()
-        out.append(f"@font-face {{ font-family: '{fam}'; font-weight: {wt}; font-style: {st};"
-                   f" src: url(data:font/ttf;base64,{b64}) format('truetype'); }}")
-    return "\n".join(out)
+        fmt = "opentype" if f.endswith(".otf") else "truetype"
+        out.append((fam, f"@font-face {{ font-family: '{fam}'; font-weight: {wt}; font-style: {st};"
+                         f" src: url(data:font/{'otf' if fmt == 'opentype' else 'ttf'};base64,{b64}) format('{fmt}'); }}"))
+    return out
 
 
-FONT_FACES = _faces()
+FONT_FACES_LIST = _faces()
+
+
+def faces_for(body):
+    """Only the fonts this design names, so each page stays small."""
+    return "\n".join(css for fam, css in FONT_FACES_LIST if fam in body)
 
 BASE_CSS = """
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -47,7 +71,7 @@ e = html.escape
 
 
 def page(bg, body):
-    return (f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{FONT_FACES}{BASE_CSS}</style></head>"
+    return (f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{faces_for(body)}{BASE_CSS}</style></head>"
             f"<body><div id='pin' style='background:{bg}'>{body}</div></body></html>")
 
 
@@ -273,4 +297,8 @@ STYLES = {"bold": bold, "hook": hook, "pack": pack, "editorial": editorial, "myt
 
 
 def build(spec):
+    import layouts2
+    if spec["style"] in layouts2.LAYOUTS:
+        bg, body, _, _ = layouts2.LAYOUTS[spec["style"]](spec)
+        return page(bg, body)
     return STYLES[spec["style"]](spec)
