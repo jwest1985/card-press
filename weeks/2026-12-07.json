@@ -410,7 +410,7 @@
     "style": "cl_h3"
    },
    "title": "Pinterest Pin Title Ideas: Copy 10 Fill-In Headlines (Free)",
-   "description": "Pinterest pin ideas come faster when you start from a pattern. The free Pin Headline Cheat Sheet gives you 10 fill-in headlines, each with an example, so you add your topic and keyword and your headline is done.",
+   "description": "Pinterest pin ideas come faster when you start from a hook. The free Pin Headline Cheat Sheet gives you 10 fill-in hooks, each with an example, so you add your topic and keyword and your headline is done.",
    "alt": "3 fill-in headlines with examples from the free Pin Headline Cheat Sheet, on a white card.",
    "link": "https://payhip.com/b/GXURd",
    "board": "Pinterest Pin Design",
@@ -617,8 +617,8 @@
     "source": "hcs-2.png",
     "style": "cl_h7"
    },
-   "title": "Pinterest Pin Ideas: 10 Headline Patterns to Fill In (Free)",
-   "description": "Pinterest pin ideas are easier when you're not staring at a blank headline. Pick one of the 10 fill-in patterns in the free Pin Headline Cheat Sheet, add what you sell, and use the example as your guide.",
+   "title": "Pinterest Pin Ideas: 10 Headline Hooks to Fill In (Free)",
+   "description": "Pinterest pin ideas are easier when you're not staring at a blank headline. Pick one of the 10 fill-in hooks in the free Pin Headline Cheat Sheet, add what you sell, and use the example as your guide.",
    "alt": "3 fill-in headlines with examples from the free Pin Headline Cheat Sheet, on a white card.",
    "link": "https://payhip.com/b/GXURd",
    "board": "Pinterest Pin Design",
@@ -1097,7 +1097,7 @@
     "btn_ink": "#FFD15C",
     "shape": "rect",
     "head": "Headlines People\nWant to Tap",
-    "sub": "Free cheat sheet with 10 patterns",
+    "sub": "Free cheat sheet with 10 hooks",
     "cta": "Download Free",
     "sub_pos": "bottom",
     "frame": "card",
@@ -1111,7 +1111,7 @@
     "style": "cl_h5"
    },
    "title": "Pinterest Content Ideas: Free Fill-In Headlines for Your Pins",
-   "description": "Pinterest content ideas need a headline that makes people tap. The free Pin Headline Cheat Sheet has 10 fill-in patterns, like How to Get ___ Without ___, plus 5 rules to keep your headlines clear.",
+   "description": "Pinterest content ideas need a headline that makes people tap. The free Pin Headline Cheat Sheet has 10 fill-in hooks, like How to Get ___ Without ___, plus 5 rules to keep your headlines clear.",
    "alt": "3 fill-in headlines with examples from the free Pin Headline Cheat Sheet, on a white card.",
    "link": "https://payhip.com/b/GXURd",
    "board": "Pinterest Pin Design",
@@ -1119,15 +1119,15 @@
     "pinterest content ideas"
    ],
    "when": "2026-12-22 13:05",
-   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-h5-v9.png",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-h5-v10.png",
    "buffer_id": "6b197f3949a267daca7706bb",
-   "v": 9,
-   "swapped_v": 5,
+   "v": 10,
+   "swapped_v": 10,
    "read_ok": 6,
    "checks": {
-    "auto": 9,
-    "read": 9,
-    "match": 9
+    "auto": 10,
+    "read": 10,
+    "match": 10
    }
   },
   {
@@ -1284,7 +1284,7 @@
     "align": "left",
     "head": "Pin Headlines\nThat Get Clicks",
     "sub": "Free fill-in cheat sheet",
-    "cta": "See the 10 Patterns",
+    "cta": "See the 10 Hooks",
     "frame": "page",
     "content": {
      "kind": "hcs_table",
@@ -1295,7 +1295,7 @@
     "style": "cl_h4"
    },
    "title": "Pinterest Pin Ideas for Sellers: Free Headline Cheat Sheet",
-   "description": "Pinterest pin ideas get clicked when the headline says what the pin is about at a glance. The free Pin Headline Cheat Sheet gives you 10 fill-in patterns and 5 simple rules to write headlines like that.",
+   "description": "Pinterest pin ideas get clicked when the headline says what the pin is about at a glance. The free Pin Headline Cheat Sheet gives you 10 fill-in hooks and 5 simple rules to write headlines like that.",
    "alt": "3 fill-in headlines with examples from the free Pin Headline Cheat Sheet, as a printed page.",
    "link": "https://payhip.com/b/GXURd",
    "board": "Pinterest Marketing Tips",
@@ -1303,15 +1303,15 @@
     "pinterest pin ideas"
    ],
    "when": "2026-12-24 19:15",
-   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-h4-v8.png",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-07-h4-v9.png",
    "buffer_id": "6b197f3b49a267daca770924",
-   "v": 8,
-   "swapped_v": 5,
+   "v": 9,
+   "swapped_v": 9,
    "read_ok": 6,
    "checks": {
-    "auto": 8,
-    "read": 8,
-    "match": 8
+    "auto": 9,
+    "read": 9,
+    "match": 9
    }
   },
   {

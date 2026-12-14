@@ -55,14 +55,14 @@
    "keywords": [
     "pinterest pin ideas"
    ],
-   "title": "Pinterest Pin Ideas: Copy-Ready Headline Patterns (Free Cheat Sheet)",
-   "description": "Pinterest pin ideas are easy to fill in when you have a pattern to copy. The free Pin Headline Cheat Sheet has 10 of them, like The ___ Checklist, each with a worked example to follow.",
+   "title": "Pinterest Pin Ideas: Copy-Ready Headline Hooks (Free Cheat Sheet)",
+   "description": "Pinterest pin ideas are easy to fill in when you have a hook to copy. The free Pin Headline Cheat Sheet has 10 of them, like The ___ Checklist, each with a worked example to follow.",
    "alt": "3 fill-in headlines with examples from the free Pin Headline Cheat Sheet, on a clipboard.",
    "design": {
     "style": "cl_b2_hc1",
     "bg": "#D3F0E5",
-    "head": "Steal These\nPin Headline\nPatterns",
-    "sub": "10 free patterns",
+    "head": "Steal These\nPin Headline\nHooks",
+    "sub": "Free with an example for each",
     "cta": "Get the Free Sheet",
     "head_ink": "#1D2B4F",
     "sub_ink": "#1D2B4F",
@@ -80,15 +80,16 @@
     },
     "source": "hcs-2.png"
    },
-   "v": 1,
+   "v": 2,
    "checks": {
-    "auto": 1,
-    "read": 1,
-    "match": 1
+    "auto": 2,
+    "read": 2,
+    "match": 2
    },
-   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc1.png",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc1-v2.png",
    "buffer_id": "6b2044dc85138083bfc6d2fd",
-   "status": "scheduled"
+   "status": "scheduled",
+   "swapped_v": 2
   },
   {
    "id": "tp1",
@@ -241,7 +242,7 @@
     "pinterest content ideas"
    ],
    "title": "Pinterest Content Ideas: Free Headline Cheat Sheet for Sellers",
-   "description": "Pinterest content ideas can come from one product turned into several pins. The free Pin Headline Cheat Sheet gives you 10 fill-in headline patterns to do that, plus 5 rules to keep every headline easy to read.",
+   "description": "Pinterest content ideas can come from one product turned into several pins. The free Pin Headline Cheat Sheet gives you 10 fill-in headline hooks to do that, plus 5 rules to keep every headline easy to read.",
    "alt": "Headline rules and fill-in headlines from the free Pin Headline Cheat Sheet, open like a booklet.",
    "design": {
     "style": "cl_b2_hc2",
@@ -432,7 +433,7 @@
     "style": "cl_b2_hc3",
     "bg": "#E6E4FA",
     "head": "Your Headline\nGets the Click",
-    "sub": "5 rules + 10 free patterns",
+    "sub": "5 rules + 10 free hooks",
     "cta": "Get the Free Sheet",
     "head_ink": "#1D2B4F",
     "sub_ink": "#1D2B4F",
@@ -449,15 +450,16 @@
     },
     "source": "hcs-1.png"
    },
-   "v": 1,
+   "v": 2,
    "checks": {
-    "auto": 1,
-    "read": 1,
-    "match": 1
+    "auto": 2,
+    "read": 2,
+    "match": 2
    },
-   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc3.png",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc3-v2.png",
    "buffer_id": "6b2044e13eee9d3557c38b62",
-   "status": "scheduled"
+   "status": "scheduled",
+   "swapped_v": 2
   },
   {
    "id": "kt3",
@@ -1170,14 +1172,14 @@
     "pinterest pin ideas"
    ],
    "title": "Pinterest Pin Ideas: 10 Fill-In Titles (Free Cheat Sheet)",
-   "description": "Pinterest pin ideas can start as a fill-in line. How to Get ___ Without ___ becomes How to Get Found Without a Big Following. The free Pin Headline Cheat Sheet has 10 patterns like that, each with an example.",
+   "description": "Pinterest pin ideas can start as a fill-in line. How to Get ___ Without ___ becomes How to Get Found Without a Big Following. The free Pin Headline Cheat Sheet has 10 hooks like that, each with an example.",
    "alt": "3 fill-in headlines with examples from the free Pin Headline Cheat Sheet, on a white card.",
    "design": {
     "style": "cl_b2_hc6",
     "bg": "#FFF6E9",
     "head": "Pin Headlines\nYou Just\nFill In",
     "sub": "Each with a worked example",
-    "cta": "Copy the Patterns",
+    "cta": "Copy the Hooks",
     "head_ink": "#1D2B4F",
     "sub_ink": "#1D2B4F",
     "btn": "#E8603F",
@@ -1197,15 +1199,16 @@
     "sticker": "10",
     "source": "hcs-2.png"
    },
-   "v": 1,
+   "v": 2,
    "checks": {
-    "auto": 1,
-    "read": 1,
-    "match": 1
+    "auto": 2,
+    "read": 2,
+    "match": 2
    },
-   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc6.png",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc6-v2.png",
    "buffer_id": "6b20452585138083bfc6edb6",
-   "status": "scheduled"
+   "status": "scheduled",
+   "swapped_v": 2
   },
   {
    "id": "kt6",
