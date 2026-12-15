@@ -174,6 +174,16 @@ def check_week(week, reports, config):
         hw = len(p.get("design", {}).get("head", "").split())
         if live and hw > 6:
             add(i, "fail", f"headline is {hw} words: keep the hook short (6 words at most)")
+        # Dec 15 owner rules: titles are plain keyword-first lines with no punctuation;
+        # no "clear not clever" style contrast lines anywhere (doesn't read like a person wrote it)
+        if live and p.get("when", "") >= "2026-12-15 10" and re.search(r"[^A-Za-z0-9 ]", t):
+            add(i, "fail", f"title has punctuation ({''.join(sorted(set(re.findall(r'[^A-Za-z0-9 ]', t))))}): plain words only")
+        if live and kw0 and not t.lower().startswith(kw0) and not t.lower().startswith("free " + kw0):
+            add(i, "warn", f"title doesn't start with its main keyword '{kw0}'")
+        if live and p.get("when", "") >= "2026-12-15 10":
+            every = " ".join([t, ds, design_text(p.get("design", {}))])
+            if re.search(r"\bclever\b|\bbeats\b|clear,? not|, not (?:a |your |the )", every, re.I):
+                add(i, "fail", "uses a 'clear not clever' style contrast line: say it plainly")
         if len(p.get("alt", "")) == 0 or len(p.get("alt", "")) > ALT_MAX:
             add(i, "fail", "alt text missing or too long")
         if p.get("link") not in allowed:

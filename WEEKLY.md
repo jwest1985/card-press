@@ -85,3 +85,9 @@ and can't be published. `engine/consistency.py` runs on every build (publish.py 
 - the pin shows that product's own images, never another product's
 - 'free' only on free products; no off-topic examples; 'keywords' not 'words'; no 'in my bio'
 - formula: about 220-character description, 20 words max on the pin, positive result-led headline
+
+## Titles (Dec 15, 2026)
+- Start with the pin's main keyword, then say plainly what the pin offers. One clear line, 40 to 65 characters.
+- No punctuation in titles: no commas, pipes, colons, brackets, plus signs, question marks or hyphens.
+- Never write "clear not clever" style contrast lines (in titles, descriptions or on the image). Say it plainly.
+- checks.py fails any title or pin that breaks these.

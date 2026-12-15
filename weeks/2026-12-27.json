@@ -11,7 +11,7 @@
    "keywords": [
     "pinterest analytics"
    ],
-   "title": "Pinterest Analytics Tracker: Log Clicks and Pick Better Keywords",
+   "title": "Pinterest Analytics Tracker for Keywords That Get Clicks",
    "description": "Pinterest analytics show your clicks, but not which keywords earned them. Copy each pin's clicks into the Pinterest Keyword Tracker and you'll see which keywords bring visitors, so you can make more pins for them.",
    "alt": "The Quick-Start Guide steps for the Pinterest Keyword Tracker, on a white card.",
    "design": {
@@ -45,7 +45,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt1.png",
    "buffer_id": "6b2044dba0fff4b855afbd4e",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Analytics Tracker: Log Clicks and Pick Better Keywords"
   },
   {
    "id": "hc1",
@@ -55,7 +56,7 @@
    "keywords": [
     "pinterest pin ideas"
    ],
-   "title": "Pinterest Pin Ideas: Copy-Ready Headline Hooks (Free Cheat Sheet)",
+   "title": "Pinterest Pin Ideas With Headline Hooks to Copy",
    "description": "Pinterest pin ideas are easy to fill in when you have a hook to copy. The free Pin Headline Cheat Sheet has 10 of them, like The ___ Checklist, each with a worked example to follow.",
    "alt": "3 fill-in headlines with examples from the free Pin Headline Cheat Sheet, on a clipboard.",
    "design": {
@@ -89,7 +90,8 @@
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc1-v2.png",
    "buffer_id": "6b2044dc85138083bfc6d2fd",
    "status": "scheduled",
-   "swapped_v": 2
+   "swapped_v": 2,
+   "title_old": "Pinterest Pin Ideas: Copy-Ready Headline Hooks (Free Cheat Sheet)"
   },
   {
    "id": "tp1",
@@ -99,7 +101,7 @@
    "keywords": [
     "pinterest template"
    ],
-   "title": "Pinterest Template Pack: 25 Canva Pin Designs for Every Product",
+   "title": "Pinterest Template Pack of 25 Canva Pin Designs",
    "description": "Pinterest template designs let you make pro-looking pins without hiring anyone. Pick one of the 25 Canva Pin Templates, swap in your product photo and headline, and it's ready to post. 50 headlines are included.",
    "alt": "8 of the 25 Canva Pinterest pin templates, on a tablet.",
    "design": {
@@ -137,7 +139,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp1.png",
    "buffer_id": "6b2044dda0fff4b855afbd51",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Template Pack: 25 Canva Pin Designs for Every Product"
   },
   {
    "id": "ck1",
@@ -147,7 +150,7 @@
    "keywords": [
     "pinterest for small business"
    ],
-   "title": "Pinterest for Small Business: Free Setup Checklist",
+   "title": "Pinterest for Small Business Free Setup Checklist",
    "description": "Pinterest for small business works when buyers can find your boards. The free Pinterest Setup Checklist shows you how to pick keywords people search and build 5 to 8 boards around them, with boxes to tick.",
    "alt": "The keywords and boards sections of the free Pinterest Setup Checklist, on a clipboard.",
    "design": {
@@ -183,7 +186,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck1.png",
    "buffer_id": "6b2044dd85138083bfc6d2ff",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest for Small Business: Free Setup Checklist"
   },
   {
    "id": "kt2",
@@ -193,7 +197,7 @@
    "keywords": [
     "pinterest seo strategy"
    ],
-   "title": "Pinterest SEO Strategy Spreadsheet: Plan and Track Your Keywords",
+   "title": "Pinterest SEO Strategy Spreadsheet for Your Keywords",
    "description": "Pinterest SEO strategy is easier when every keyword is in one place. The Pinterest Keyword Tracker lists your keywords with their searches, trend and competition, and its Priority column shows where to start.",
    "alt": "The Pinterest Keyword Tracker table with its top picks marked, on a laptop.",
    "design": {
@@ -231,7 +235,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt2.png",
    "buffer_id": "6b2044de85138083bfc6d301",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest SEO Strategy Spreadsheet: Plan and Track Your Keywords"
   },
   {
    "id": "hc2",
@@ -241,7 +246,7 @@
    "keywords": [
     "pinterest content ideas"
    ],
-   "title": "Pinterest Content Ideas: Free Headline Cheat Sheet for Sellers",
+   "title": "Pinterest Content Ideas for When You Run Out of Headlines",
    "description": "Pinterest content ideas can come from one product turned into several pins. The free Pin Headline Cheat Sheet gives you 10 fill-in headline hooks to do that, plus 5 rules to keep every headline easy to read.",
    "alt": "Headline rules and fill-in headlines from the free Pin Headline Cheat Sheet, open like a booklet.",
    "design": {
@@ -278,7 +283,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc2.png",
    "buffer_id": "6b2044df85138083bfc6d303",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Content Ideas: Free Headline Cheat Sheet for Sellers"
   },
   {
    "id": "ck2",
@@ -288,7 +294,7 @@
    "keywords": [
     "pinterest business account"
    ],
-   "title": "Pinterest Business Account: How to Switch (Free Checklist)",
+   "title": "Pinterest Business Account Setup With a Free Checklist",
    "description": "Pinterest business account setup gives you analytics, and switching costs nothing. The free Pinterest Setup Checklist shows you how to convert your profile, set your name and photo and claim your website.",
    "alt": "The business account section of the free Pinterest Setup Checklist, on a phone screen.",
    "design": {
@@ -331,7 +337,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck2.png",
    "buffer_id": "6b2044e085138083bfc6d30c",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Business Account: How to Switch (Free Checklist)"
   },
   {
    "id": "ks1",
@@ -341,8 +348,8 @@
    "keywords": [
     "pinterest keyword research"
    ],
-   "title": "Pinterest Keyword Research in 4 Steps (Free Starter Sheet)",
-   "description": "Pinterest keyword research starts with what your buyers type into search, not your product's name. The free Pinterest Keyword Starter Sheet walks you through 4 steps to find and check those keywords.",
+   "title": "Pinterest Keyword Research in 4 Simple Steps",
+   "description": "Pinterest keyword research starts with the keywords your buyers type into search. The free Pinterest Keyword Starter Sheet walks you through 4 steps to find and check them, so each pin goes after keywords people actually search for.",
    "alt": "Steps 1, 2 and 3 of the free Pinterest Keyword Starter Sheet, on a laptop.",
    "design": {
     "style": "cl_b2_ks1",
@@ -373,7 +380,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ks1.png",
    "buffer_id": "6b2044e0f65e51a1c2a846f3",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Keyword Research in 4 Steps (Free Starter Sheet)"
   },
   {
    "id": "tp2",
@@ -383,7 +391,7 @@
    "keywords": [
     "pinterest pin design"
    ],
-   "title": "Pinterest Pin Design Made Simple: 25 Canva Templates",
+   "title": "Pinterest Pin Design Made Simple With 25 Canva Templates",
    "description": "Pinterest pin design is easier when the layout is already done for you. The 25 Canva Pin Templates have big, readable headlines built in. Change the colours to match your shop and add one of the 50 headlines.",
    "alt": "4 of the 25 Canva Pinterest pin templates, fanned out like cards.",
    "design": {
@@ -416,7 +424,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp2.png",
    "buffer_id": "6b2044e1f65e51a1c2a846f5",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Pin Design Made Simple: 25 Canva Templates"
   },
   {
    "id": "hc3",
@@ -426,7 +435,7 @@
    "keywords": [
     "pinterest pin design ideas"
    ],
-   "title": "Pinterest Pin Design Ideas: Headline First (Free Cheat Sheet)",
+   "title": "Pinterest Pin Design Ideas That Start With the Headline",
    "description": "Pinterest pin design ideas should start with the headline, because that's what people read first. The free Pin Headline Cheat Sheet shows you how to keep it short, lead with a keyword and make it big enough for a phone.",
    "alt": "4 of the 5 headline rules from the free Pin Headline Cheat Sheet, on a laptop.",
    "design": {
@@ -459,7 +468,8 @@
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc3-v2.png",
    "buffer_id": "6b2044e13eee9d3557c38b62",
    "status": "scheduled",
-   "swapped_v": 2
+   "swapped_v": 2,
+   "title_old": "Pinterest Pin Design Ideas: Headline First (Free Cheat Sheet)"
   },
   {
    "id": "kt3",
@@ -469,7 +479,7 @@
    "keywords": [
     "pinterest seo keywords"
    ],
-   "title": "Pinterest SEO Keywords Tracker: See Which to Use First",
+   "title": "Pinterest SEO Keywords Ranked So You Know What to Pin First",
    "description": "Pinterest SEO keywords are easier to choose when they're ranked for you. Fill in a row per keyword and the Pinterest Keyword Tracker scores it and marks your top picks, so you know which keyword to pin first.",
    "alt": "The Pinterest Keyword Tracker table with its top picks marked, on a white card.",
    "design": {
@@ -507,7 +517,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt3.png",
    "buffer_id": "6b2044ff3eee9d3557c39771",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest SEO Keywords Tracker: See Which to Use First"
   },
   {
    "id": "ck3",
@@ -517,7 +528,7 @@
    "keywords": [
     "how to sell on pinterest"
    ],
-   "title": "How to Sell on Pinterest: Free Checklist From Account to Boards",
+   "title": "How to Sell on Pinterest With Boards Buyers Can Find",
    "description": "How to sell on Pinterest comes down to boards buyers can find. The free Pinterest Setup Checklist shows you how to group your keywords into 5 to 8 boards, name them clearly and link your pins to your shop.",
    "alt": "The boards section of the free Pinterest Setup Checklist, on a white card.",
    "design": {
@@ -554,7 +565,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck3.png",
    "buffer_id": "6b2044ff889b2fdd1115f63e",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "How to Sell on Pinterest: Free Checklist From Account to Boards"
   },
   {
    "id": "tp3",
@@ -564,7 +576,7 @@
    "keywords": [
     "pinterest canva templates"
    ],
-   "title": "Pinterest Canva Templates for Sellers: 25 Pins + 50 Headlines",
+   "title": "Pinterest Canva Templates That Match Your Brand",
    "description": "Pinterest Canva templates are easy to make your own. Each of the 25 Canva Pin Templates is fully editable, so you can change the text, photos and colours to fit your brand. 50 fill-in headlines come with them.",
    "alt": "8 of the 25 Canva Pinterest pin templates, on a laptop.",
    "design": {
@@ -616,7 +628,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp3.png",
    "buffer_id": "6b20450085138083bfc6e255",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Canva Templates for Sellers: 25 Pins + 50 Headlines"
   },
   {
    "id": "ks2",
@@ -626,7 +639,7 @@
    "keywords": [
     "pinterest seo keywords"
    ],
-   "title": "Pinterest SEO Keywords: Test Each One First (Free Worksheet)",
+   "title": "Pinterest SEO Keywords Tested With a Free Worksheet",
    "description": "Pinterest SEO keywords need two checks before you use them. Does the keyword show up in Pinterest's suggestions, and do the top pins match what you sell? The free Pinterest Keyword Starter Sheet helps you check both.",
    "alt": "The keyword worksheet from the free Pinterest Keyword Starter Sheet, on a clipboard.",
    "design": {
@@ -659,7 +672,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ks2.png",
    "buffer_id": "6b2045013eee9d3557c39773",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest SEO Keywords: Test Each One First (Free Worksheet)"
   },
   {
    "id": "kt4",
@@ -669,7 +683,7 @@
    "keywords": [
     "seo pinterest"
    ],
-   "title": "SEO Pinterest Tracker: Keep Every Keyword in One Spreadsheet",
+   "title": "SEO Pinterest Tracker for All Your Keywords in One Place",
    "description": "SEO Pinterest work gets messy when your keywords live in your head. The Pinterest Keyword Tracker keeps every keyword, its searches and each pin's results in one spreadsheet that opens in Excel or Google Sheets.",
    "alt": "The Pinterest Keyword Tracker table with its top picks marked, in a browser window.",
    "design": {
@@ -707,7 +721,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt4.png",
    "buffer_id": "6b204501583f0f5cc88f605b",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "SEO Pinterest Tracker: Keep Every Keyword in One Spreadsheet"
   },
   {
    "id": "hc4",
@@ -717,14 +732,14 @@
    "keywords": [
     "pinterest pin ideas"
    ],
-   "title": "Pinterest Pin Ideas: Clear Headlines Win (Free Cheat Sheet)",
-   "description": "Pinterest pin ideas work best when the headline is clear, not clever. If someone can't tell what your pin is about in one look, they scroll past. The free Pin Headline Cheat Sheet shows you how to fix that.",
+   "title": "Pinterest Pin Ideas With a Free Headline Cheat Sheet",
+   "description": "Pinterest pin ideas only work when people can tell what your pin is about in one look. If they can't, they scroll past. The free Pin Headline Cheat Sheet gives you 5 rules and 10 hooks to write headlines that make sense right away.",
    "alt": "4 of the 5 headline rules from the free Pin Headline Cheat Sheet, as a printed page.",
    "design": {
     "style": "cl_b2_hc4",
     "bg": "#D3F0E5",
-    "head": "Why Clever Pin\nHeadlines Get\nIgnored",
-    "sub": "One of 5 free headline rules",
+    "head": "Headlines People\nGet at a Glance",
+    "sub": "5 free headline rules",
     "cta": "Read the Rules",
     "head_ink": "#1D2B4F",
     "sub_ink": "#1D2B4F",
@@ -742,15 +757,17 @@
     "rot": -2,
     "source": "hcs-1.png"
    },
-   "v": 1,
+   "v": 2,
    "checks": {
-    "auto": 1,
-    "read": 1,
-    "match": 1
+    "auto": 2,
+    "read": 2,
+    "match": 2
    },
-   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc4.png",
+   "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc4-v2.png",
    "buffer_id": "6b204502a0fff4b855afcab5",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Pin Ideas: Clear Headlines Win (Free Cheat Sheet)",
+   "swapped_v": 2
   },
   {
    "id": "tp4",
@@ -760,7 +777,7 @@
    "keywords": [
     "pinterest templates canva"
    ],
-   "title": "Pinterest Templates Canva Pack: 25 Pins Built for Phone Screens",
+   "title": "Pinterest Templates Canva Pack Built for Phone Screens",
    "description": "Pinterest templates Canva users can edit still need to read well on a phone, where most people scroll. The 25 Canva Pin Templates use large, high-contrast headlines, and a headline swipe file comes with them.",
    "alt": "8 of the 25 Canva Pinterest pin templates on two phone screens.",
    "design": {
@@ -819,7 +836,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp4.png",
    "buffer_id": "6b204502583f0f5cc88f614e",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Templates Canva Pack: 25 Pins Built for Phone Screens"
   },
   {
    "id": "ck4",
@@ -829,7 +847,7 @@
    "keywords": [
     "pinterest marketing strategy"
    ],
-   "title": "Pinterest Marketing Strategy Checklist: Set Up Before You Pin",
+   "title": "Pinterest Marketing Strategy Checklist to Finish Your Setup",
    "description": "Pinterest marketing strategy works best when your setup is complete. The free Pinterest Setup Checklist covers your account, keywords, boards, pins and a simple routine, so you can see which step you skipped.",
    "alt": "Two pages of the free Pinterest Setup Checklist, open like a booklet.",
    "design": {
@@ -873,7 +891,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck4.png",
    "buffer_id": "6b204502a0fff4b855afcab6",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Marketing Strategy Checklist: Set Up Before You Pin"
   },
   {
    "id": "ks3",
@@ -883,8 +902,8 @@
    "keywords": [
     "pinterest seo tips"
    ],
-   "title": "Pinterest SEO Tips: Use the Keywords Buyers Type (Free Sheet)",
-   "description": "Pinterest SEO tips start with your buyer, not your product. Write down what they would type into search, the thing they want or the problem they have. That's step one in the free Pinterest Keyword Starter Sheet.",
+   "title": "Pinterest SEO Tips for Keywords Buyers Actually Search",
+   "description": "Pinterest SEO tips start with your buyer. Write down what they would type into search, like the thing they want or the problem they have. That's step one in the free Pinterest Keyword Starter Sheet.",
    "alt": "Steps 1, 2 and 3 of the free Pinterest Keyword Starter Sheet, on a white card.",
    "design": {
     "style": "cl_b2_ks3",
@@ -917,7 +936,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ks3.png",
    "buffer_id": "6b204503583f0f5cc88f6150",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest SEO Tips: Use the Keywords Buyers Type (Free Sheet)"
   },
   {
    "id": "kt5",
@@ -927,7 +947,7 @@
    "keywords": [
     "pinterest traffic"
    ],
-   "title": "Pinterest Traffic Spreadsheet: Which Keywords Bring Visitors?",
+   "title": "Pinterest Traffic Spreadsheet to See Which Keywords Bring Visitors",
    "description": "Pinterest traffic depends on which keywords your pins are found for. Log each pin and its clicks in the Pinterest Keyword Tracker and you'll see which keywords bring people to your shop. Guide included.",
    "alt": "The Quick-Start Guide steps for the Pinterest Keyword Tracker, on a phone screen.",
    "design": {
@@ -969,7 +989,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt5.png",
    "buffer_id": "6b204503889b2fdd1115fc1a",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Traffic Spreadsheet: Which Keywords Bring Visitors?"
   },
   {
    "id": "hc5",
@@ -979,7 +1000,7 @@
    "keywords": [
     "pinterest content ideas"
    ],
-   "title": "Pinterest Content Ideas: Write Pin Titles That Show in the Feed",
+   "title": "Pinterest Content Ideas for Titles That Show in the Feed",
    "description": "Pinterest content ideas get lost when the start of the title is cut off in the feed. Put your keyword and your point in the first 40 characters. The free Pin Headline Cheat Sheet has this rule and 4 more.",
    "alt": "4 of the 5 headline rules from the free Pin Headline Cheat Sheet, in a browser window.",
    "design": {
@@ -1011,7 +1032,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc5.png",
    "buffer_id": "6b20452185138083bfc6ed7b",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Content Ideas: Write Pin Titles That Show in the Feed"
   },
   {
    "id": "ck5",
@@ -1021,7 +1043,7 @@
    "keywords": [
     "pinterest marketing tips"
    ],
-   "title": "Pinterest Marketing Tips for New Accounts: Free Setup Checklist",
+   "title": "Pinterest Marketing Tips for New Accounts With a Free Checklist",
    "description": "Pinterest marketing tips for a new account start with the basics. Set up your business account, name boards after keywords and link each pin to the right page. The free Pinterest Setup Checklist covers it all.",
    "alt": "The boards and pins sections of the free Pinterest Setup Checklist, as a printed page.",
    "design": {
@@ -1057,7 +1079,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck5.png",
    "buffer_id": "6b2045223eee9d3557c3aa49",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Marketing Tips for New Accounts: Free Setup Checklist"
   },
   {
    "id": "ks4",
@@ -1067,7 +1090,7 @@
    "keywords": [
     "pinterest keyword research"
    ],
-   "title": "Pinterest Keyword Research: Check the Top Pins First (Free)",
+   "title": "Pinterest Keyword Research Starting With the Top Pins",
    "description": "Pinterest keyword research has one test that matters most. Search the keyword and look at the top pins: if they don't match what you sell, skip it. The free Pinterest Keyword Starter Sheet walks you through it.",
    "alt": "Steps 1, 2 and 3 of the free Pinterest Keyword Starter Sheet, in a browser window.",
    "design": {
@@ -1099,7 +1122,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ks4.png",
    "buffer_id": "6b204523f65e51a1c2a85a7f",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Keyword Research: Check the Top Pins First (Free)"
   },
   {
    "id": "tp5",
@@ -1109,7 +1133,7 @@
    "keywords": [
     "pinterest pin design ideas"
    ],
-   "title": "Pinterest Pin Design Ideas for Your Shop: 25 Canva Templates",
+   "title": "Pinterest Pin Design Ideas for a Fresh Look Every Time",
    "description": "Pinterest pin design ideas run out fast when you post often. The 25 Canva Pin Templates give you different styles to rotate, from bold text pins to photo layouts, and 50 ready headlines to go with them.",
    "alt": "8 of the 25 Canva Pinterest pin templates, in a browser window.",
    "design": {
@@ -1161,7 +1185,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp5.png",
    "buffer_id": "6b204525889b2fdd1116068e",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Pin Design Ideas for Your Shop: 25 Canva Templates"
   },
   {
    "id": "hc6",
@@ -1171,7 +1196,7 @@
    "keywords": [
     "pinterest pin ideas"
    ],
-   "title": "Pinterest Pin Ideas: 10 Fill-In Titles (Free Cheat Sheet)",
+   "title": "Pinterest Pin Ideas Cheat Sheet With Headlines You Fill In",
    "description": "Pinterest pin ideas can start as a fill-in line. How to Get ___ Without ___ becomes How to Get Found Without a Big Following. The free Pin Headline Cheat Sheet has 10 hooks like that, each with an example.",
    "alt": "3 fill-in headlines with examples from the free Pin Headline Cheat Sheet, on a white card.",
    "design": {
@@ -1208,7 +1233,8 @@
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc6-v2.png",
    "buffer_id": "6b20452585138083bfc6edb6",
    "status": "scheduled",
-   "swapped_v": 2
+   "swapped_v": 2,
+   "title_old": "Pinterest Pin Ideas: 10 Fill-In Titles (Free Cheat Sheet)"
   },
   {
    "id": "kt6",
@@ -1218,7 +1244,7 @@
    "keywords": [
     "pinterest seo tips"
    ],
-   "title": "Pinterest SEO Tips: Track Your Keywords With This Spreadsheet",
+   "title": "Pinterest SEO Tips for Tracking Your Keywords",
    "description": "Pinterest SEO tips are easier to follow when you track your keywords. The Pinterest Keyword Tracker keeps each keyword's searches and results in one place, so you can see what to repeat. Guide with screenshots included.",
    "alt": "The Pinterest Keyword Tracker table with its top picks marked, on a clipboard.",
    "design": {
@@ -1256,7 +1282,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt6.png",
    "buffer_id": "6b204527889b2fdd11160693",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest SEO Tips: Track Your Keywords With This Spreadsheet"
   },
   {
    "id": "ck6",
@@ -1266,7 +1293,7 @@
    "keywords": [
     "pinterest affiliate marketing"
    ],
-   "title": "Pinterest Affiliate Marketing: Free Account Setup Checklist",
+   "title": "Pinterest Affiliate Marketing Starts With a Free Setup Checklist",
    "description": "Pinterest affiliate marketing works better on a business account with the right boards. The free Pinterest Setup Checklist shows you how to convert your account, choose keywords and build boards before your first affiliate pin.",
    "alt": "The business account and keywords sections of the free Pinterest Setup Checklist, on a laptop.",
    "design": {
@@ -1302,7 +1329,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck6.png",
    "buffer_id": "6b204527889b2fdd11160694",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Affiliate Marketing: Free Account Setup Checklist"
   },
   {
    "id": "tp6",
@@ -1312,7 +1340,7 @@
    "keywords": [
     "pinterest pin templates"
    ],
-   "title": "Pinterest Pin Templates With Big Headlines (25 Canva Designs)",
+   "title": "Pinterest Pin Templates With Big Headlines That Stop the Scroll",
    "description": "Pinterest pin templates with big headlines are what people actually read while scrolling. All 25 Canva Pin Templates put the headline first, and you can pick a headline for each one from the swipe file.",
    "alt": "5 of the 25 Canva Pinterest pin templates, fanned out like cards.",
    "design": {
@@ -1347,7 +1375,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp6.png",
    "buffer_id": "6b204528889b2fdd11160696",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Pin Templates With Big Headlines (25 Canva Designs)"
   },
   {
    "id": "ks5",
@@ -1357,7 +1386,7 @@
    "keywords": [
     "pinterest seo keywords"
    ],
-   "title": "Pinterest SEO Keywords: One Main Keyword per Pin (Free Sheet)",
+   "title": "Pinterest SEO Keywords and Where Your Main One Goes",
    "description": "Pinterest SEO keywords work best when each pin has one main keyword in the right places. Put it in the pin title, the first sentence and the board name. Step 4 of the free Pinterest Keyword Starter Sheet covers it.",
    "alt": "Steps 3 and 4 of the free Pinterest Keyword Starter Sheet, on a phone screen.",
    "design": {
@@ -1398,7 +1427,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ks5.png",
    "buffer_id": "6b204528a0fff4b855afd9bf",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest SEO Keywords: One Main Keyword per Pin (Free Sheet)"
   },
   {
    "id": "kt7",
@@ -1408,7 +1438,7 @@
    "keywords": [
     "pinterest keyword research"
    ],
-   "title": "Pinterest Keyword Research Tracker for Excel and Google Sheets",
+   "title": "Pinterest Keyword Research Tracker for Knowing When to Pin",
    "description": "Pinterest keyword research tells you what people search, and the trend tells you when. The Pinterest Keyword Tracker shows each keyword's peak month, so you can pin it before people start searching.",
    "alt": "The Quick-Start Guide steps and trend chart from the Pinterest Keyword Tracker, open like a booklet.",
    "design": {
@@ -1444,7 +1474,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt7.png",
    "buffer_id": "6b20452985138083bfc6ef8a",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Keyword Research Tracker for Excel and Google Sheets"
   },
   {
    "id": "hc7",
@@ -1454,7 +1485,7 @@
    "keywords": [
     "pinterest pin design ideas"
    ],
-   "title": "Pinterest Pin Design Ideas: Keep Headlines Short (Free Cheat Sheet)",
+   "title": "Pinterest Pin Design Ideas With Short Headlines That Work",
    "description": "Pinterest pin design ideas work better with short headlines, because your pin shows up small on a phone. Keep the text on your design brief and large. The free Pin Headline Cheat Sheet has 5 rules like this.",
    "alt": "3 of the 5 headline rules from the free Pin Headline Cheat Sheet, on a phone screen.",
    "design": {
@@ -1491,7 +1522,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc7.png",
    "buffer_id": "6b20457785138083bfc70152",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Pin Design Ideas: Keep Headlines Short (Free Cheat Sheet)"
   },
   {
    "id": "tp7",
@@ -1501,7 +1533,7 @@
    "keywords": [
     "pinterest templates"
    ],
-   "title": "Pinterest Templates for Digital Product Sellers (25 in Canva)",
+   "title": "Pinterest Templates for Digital Product Sellers",
    "description": "Pinterest templates make it easy to turn a digital product into a pin. Drop a mockup of your planner, printable or course into one of the 25 Canva Pin Templates, change the headline and colours, and it's ready.",
    "alt": "6 of the 25 Canva Pinterest pin templates, on a white card.",
    "design": {
@@ -1552,7 +1584,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp7.png",
    "buffer_id": "6b204578f65e51a1c2a86b0f",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Templates for Digital Product Sellers (25 in Canva)"
   },
   {
    "id": "ck7",
@@ -1562,7 +1595,7 @@
    "keywords": [
     "pinterest for business"
    ],
-   "title": "Pinterest for Business, Set Up Right: Free 5-Section Checklist",
+   "title": "Pinterest for Business Checklist to Get Ready for Buyers",
    "description": "Pinterest for business works when your account is ready before buyers arrive. The free Pinterest Setup Checklist takes you from your profile to keywords, boards and a pinning routine you can keep up.",
    "alt": "The keywords and routine sections of the free Pinterest Setup Checklist, on a laptop.",
    "design": {
@@ -1598,7 +1631,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck7.png",
    "buffer_id": "6b204578f65e51a1c2a86b11",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest for Business, Set Up Right: Free 5-Section Checklist"
   },
   {
    "id": "ks6",
@@ -1608,7 +1642,7 @@
    "keywords": [
     "pinterest seo tips"
    ],
-   "title": "Pinterest SEO Tips: Check 12 Keyword Ideas (Free Worksheet)",
+   "title": "Pinterest SEO Tips With 2 Quick Checks for Every Keyword",
    "description": "Pinterest SEO tips are easier to use when you write them down. List up to 12 keyword ideas, then mark yes or no for each of the two checks. The free Pinterest Keyword Starter Sheet has the worksheet ready.",
    "alt": "The keyword worksheet from the free Pinterest Keyword Starter Sheet, as a printed page.",
    "design": {
@@ -1642,7 +1676,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ks6.png",
    "buffer_id": "6b2045793eee9d3557c3bfdb",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest SEO Tips: Check 12 Keyword Ideas (Free Worksheet)"
   },
   {
    "id": "kt8",
@@ -1652,7 +1687,7 @@
    "keywords": [
     "pinterest seo"
    ],
-   "title": "Pinterest SEO Spreadsheet: Know Your Best Keywords",
+   "title": "Pinterest SEO Spreadsheet That Picks Your Top Keywords",
    "description": "Pinterest SEO is easier when the best keywords are picked for you. Score each keyword on searches and competition, and the Pinterest Keyword Tracker marks your top picks. It opens in Excel and Google Sheets.",
    "alt": "The Pinterest Keyword Tracker table with its top picks marked, as a printed page.",
    "design": {
@@ -1689,7 +1724,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt8.png",
    "buffer_id": "6b204579889b2fdd11161dc0",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest SEO Spreadsheet: Know Your Best Keywords"
   },
   {
    "id": "hc8",
@@ -1699,7 +1735,7 @@
    "keywords": [
     "pinterest content ideas"
    ],
-   "title": "Pinterest Content Ideas: Problem-First Pin Headlines (Free)",
+   "title": "Pinterest Content Ideas With Headlines That Solve a Problem",
    "description": "Pinterest content ideas get noticed when the headline solves a problem people already have. Say the problem, then the fix, like No Clicks? Use Bigger Pin Headlines. Rule 3 in the free Pin Headline Cheat Sheet covers it.",
    "alt": "4 of the 5 headline rules from the free Pin Headline Cheat Sheet, on a white card.",
    "design": {
@@ -1732,7 +1768,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc8.png",
    "buffer_id": "6b20457a889b2fdd11161dc2",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Content Ideas: Problem-First Pin Headlines (Free)"
   },
   {
    "id": "ck8",
@@ -1742,7 +1779,7 @@
    "keywords": [
     "pinterest business account"
    ],
-   "title": "Pinterest Business Account Checklist: Name, Photo, About and Website",
+   "title": "Pinterest Business Account Details Buyers Trust",
    "description": "Pinterest business account details are what buyers see before they click. Use your name or brand, a clear photo, a short About section and a claimed website. The free Pinterest Setup Checklist covers each one.",
    "alt": "The business account section of the free Pinterest Setup Checklist, on a white card.",
    "design": {
@@ -1779,7 +1816,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck8.png",
    "buffer_id": "6b20457a3eee9d3557c3c017",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Business Account Checklist: Name, Photo, About and Website"
   },
   {
    "id": "ks7",
@@ -1789,7 +1827,7 @@
    "keywords": [
     "pinterest keyword research"
    ],
-   "title": "Pinterest Keyword Research Using Pinterest Search (Free Sheet)",
+   "title": "Pinterest Keyword Research Using the Search Bar",
    "description": "Pinterest keyword research can start right in the search bar. Type your idea and look at the suggestions that drop down, because they come from what people search. Write them down in the free Pinterest Keyword Starter Sheet.",
    "alt": "Steps 1 and 2 and the keyword worksheet from the free Pinterest Keyword Starter Sheet, open like a booklet.",
    "design": {
@@ -1825,7 +1863,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ks7.png",
    "buffer_id": "6b20457ba0fff4b855afea77",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Keyword Research Using Pinterest Search (Free Sheet)"
   },
   {
    "id": "tp8",
@@ -1835,7 +1874,7 @@
    "keywords": [
     "pinterest content ideas"
    ],
-   "title": "Pinterest Content Ideas: 25 Canva Pin Templates + 50 Headlines",
+   "title": "Pinterest Content Ideas With 25 Pin Templates and 50 Headlines",
    "description": "Pinterest content ideas come easier with a design and a headline ready to go. The 25 Canva Pin Templates come with a swipe file of 50 fill-in headlines, so every pin starts half done. Made for sellers.",
    "alt": "4 of the 25 Canva Pinterest pin templates beside 2 fill-in headlines from the 50-headline swipe file, open like a booklet.",
    "design": {
@@ -1891,7 +1930,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp8.png",
    "buffer_id": "6b20457b583f0f5cc88f8382",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Content Ideas: 25 Canva Pin Templates + 50 Headlines"
   },
   {
    "id": "hc9",
@@ -1901,8 +1941,8 @@
    "keywords": [
     "pinterest pin ideas"
    ],
-   "title": "Pinterest Pin Ideas: Lead Your Title With What People Search (Free)",
-   "description": "Pinterest pin ideas get found by the keywords in their titles. Lead with what your buyer types into Pinterest, not a clever name for your product. The free Pin Headline Cheat Sheet explains this rule and 4 more.",
+   "title": "Pinterest Pin Ideas With Titles People Find in Search",
+   "description": "Pinterest pin ideas get found by the keywords in their titles. Start your title with what your buyer types into Pinterest search. The free Pin Headline Cheat Sheet explains this rule and 4 more.",
    "alt": "4 of the 5 headline rules from the free Pin Headline Cheat Sheet, on a white card.",
    "design": {
     "style": "cl_b2_hc9",
@@ -1934,7 +1974,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-hc9.png",
    "buffer_id": "6b20457c889b2fdd11161e6c",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Pin Ideas: Lead Your Title With What People Search (Free)"
   },
   {
    "id": "kt9",
@@ -1944,7 +1985,7 @@
    "keywords": [
     "pinterest keyword tracker"
    ],
-   "title": "Pinterest Keyword Tracker for Sellers: Excel + Google Sheets",
+   "title": "Pinterest Keyword Tracker That Shows When Keywords Peak",
    "description": "Pinterest keyword tracker sheets show you when each keyword gets searched most. The Pinterest Keyword Tracker marks each keyword's peak month, so you can pin it before the busy season. Excel or Google Sheets.",
    "alt": "The Pinterest Keyword Tracker trend chart with a January peak, in a browser window.",
    "design": {
@@ -1976,7 +2017,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-kt9.png",
    "buffer_id": "6b20457c583f0f5cc88f83ad",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Keyword Tracker for Sellers: Excel + Google Sheets"
   },
   {
    "id": "ck9",
@@ -1986,7 +2028,7 @@
    "keywords": [
     "pinterest marketing strategy"
    ],
-   "title": "Pinterest Marketing Strategy: Build 5 to 8 Boards (Free Checklist)",
+   "title": "Pinterest Marketing Strategy Checklist for Boards That Get Seen",
    "description": "Pinterest marketing strategy depends on boards that match what people search. Group your keywords into 5 to 8 topics and name a board after each one. The free Pinterest Setup Checklist walks you through it.",
    "alt": "The boards section of the free Pinterest Setup Checklist, on a clipboard.",
    "design": {
@@ -2022,7 +2064,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ck9.png",
    "buffer_id": "6b20457df65e51a1c2a86c0e",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest Marketing Strategy: Build 5 to 8 Boards (Free Checklist)"
   },
   {
    "id": "tp9",
@@ -2032,7 +2075,7 @@
    "keywords": [
     "pinterest pin templates"
    ],
-   "title": "Ready-Made Pinterest Pin Templates for Canva (25 + 50 Headlines)",
+   "title": "Pinterest Pin Templates So You Never Start From a Blank Page",
    "description": "Pinterest pin templates in Canva mean you never start from a blank page. Open one of the 25 Canva Pin Templates, type your headline, add your product image and save. 50 headlines come with them.",
    "alt": "6 of the 25 Canva Pinterest pin templates, on a tablet.",
    "design": {
@@ -2068,7 +2111,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-tp9.png",
    "buffer_id": "6b20457d85138083bfc7016c",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Ready-Made Pinterest Pin Templates for Canva (25 + 50 Headlines)"
   },
   {
    "id": "ks8",
@@ -2078,7 +2122,7 @@
    "keywords": [
     "pinterest seo keywords"
    ],
-   "title": "Pinterest SEO Keywords: Skip the Ones That Don't Fit (Free)",
+   "title": "Pinterest SEO Keywords and How to Skip the Wrong Ones",
    "description": "Pinterest SEO keywords can bring the wrong people to your pins. Some popular keywords show pins nothing like yours. Check the top pins before you use any keyword. The free Pinterest Keyword Starter Sheet shows you how.",
    "alt": "The keyword worksheet from the free Pinterest Keyword Starter Sheet, on a laptop.",
    "design": {
@@ -2111,7 +2155,8 @@
    },
    "image_url": "https://raw.githubusercontent.com/jwest1985/card-press/images/2026-12-27-ks8.png",
    "buffer_id": "6b20457d85138083bfc7016d",
-   "status": "scheduled"
+   "status": "scheduled",
+   "title_old": "Pinterest SEO Keywords: Skip the Ones That Don't Fit (Free)"
   }
  ],
  "threads": []
