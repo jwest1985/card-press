@@ -91,3 +91,8 @@ and can't be published. `engine/consistency.py` runs on every build (publish.py 
 - No punctuation in titles: no commas, pipes, colons, brackets, plus signs, question marks or hyphens.
 - Never write "clear not clever" style contrast lines (in titles, descriptions or on the image). Say it plainly.
 - checks.py fails any title or pin that breaks these.
+
+## Descriptions and wording (Dec 15, 2026)
+- Every description starts with the pin's main keyword, then reads like a person talking: varied openings, no em dashes, no "X, not Y" lines, no stock phrases ("walks you through", "takes the guessing out", "unlock", "game changer"), no forced lists of three.
+- Cheat sheet fill-in headlines are "hooks", never "patterns". Checklist pins say "Free Setup Checklist", never "5-section".
+- checks.py fails any pin that breaks these. Nothing is scheduled until build.py shows 0 fails and the triple check (auto, read, match) is recorded.

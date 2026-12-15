@@ -190,6 +190,10 @@ def check_week(week, reports, config):
             tells = re.findall(r"—|–|walks? you through|takes? the guess\w*|\belevate|\bseamless|game[- ]changer|must-have|\bunlock|effortless"
                                r"|\bdelve|\bcrucial|\bpivotal|\bnavigate|it's worth noting|whether you're|look no further|all come back to"
                                r"|made for sellers\.|guide included\.|not just\b", ds, re.I)
+            if re.search(r"\bpatterns?\b", every, re.I):
+                add(i, "fail", "says 'pattern': call the cheat sheet's fill-in headlines 'hooks'")
+            if re.search(r"5[- ]section", every, re.I):
+                add(i, "fail", "says '5-section': say 'Free Setup Checklist'")
             if tells:
                 add(i, "fail", f"description has AI-sounding wording: {', '.join(sorted(set(t.lower() for t in tells)))}")
         if len(p.get("alt", "")) == 0 or len(p.get("alt", "")) > ALT_MAX:
