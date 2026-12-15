@@ -184,6 +184,14 @@ def check_week(week, reports, config):
             every = " ".join([t, ds, design_text(p.get("design", {}))])
             if re.search(r"\bclever\b|\bbeats\b|clear,? not|, not (?:a |your |the )", every, re.I):
                 add(i, "fail", "uses a 'clear not clever' style contrast line: say it plainly")
+            # Dec 15 owner rule: descriptions start with the keyword and show no AI writing tells
+            if kw0 and not ds.lower().startswith(kw0):
+                add(i, "fail", f"description must start with its main keyword '{kw0}'")
+            tells = re.findall(r"—|–|walks? you through|takes? the guess\w*|\belevate|\bseamless|game[- ]changer|must-have|\bunlock|effortless"
+                               r"|\bdelve|\bcrucial|\bpivotal|\bnavigate|it's worth noting|whether you're|look no further|all come back to"
+                               r"|made for sellers\.|guide included\.|not just\b", ds, re.I)
+            if tells:
+                add(i, "fail", f"description has AI-sounding wording: {', '.join(sorted(set(t.lower() for t in tells)))}")
         if len(p.get("alt", "")) == 0 or len(p.get("alt", "")) > ALT_MAX:
             add(i, "fail", "alt text missing or too long")
         if p.get("link") not in allowed:
