@@ -96,3 +96,20 @@ and can't be published. `engine/consistency.py` runs on every build (publish.py 
 - Every description starts with the pin's main keyword, then reads like a person talking: varied openings, no em dashes, no "X, not Y" lines, no stock phrases ("walks you through", "takes the guessing out", "unlock", "game changer"), no forced lists of three.
 - Cheat sheet fill-in headlines are "hooks", never "patterns". Checklist pins say "Free Setup Checklist", never "5-section".
 - checks.py fails any pin that breaks these. Nothing is scheduled until build.py shows 0 fails and the triple check (auto, read, match) is recorded.
+
+## Hooks (Dec 15, 2026)
+Every new pin names its hook shape in `design.hook`. The 8 shapes (engine/hooks.py has examples):
+1. `situation` - call out the reader's exact situation ("Pins Getting Views but No Clicks?")
+2. `without` - the result without the hard part ("Pin Designs Without Hiring a Designer")
+3. `mistake` - warn about a mistake they're making ("Don't Pin Until You Check This")
+4. `hidden` - the thing most people skip ("The Keyword Check Most Sellers Skip")
+5. `diagnosis` - why the problem happens ("Why Your Pins Get Zero Clicks")
+6. `stop_start` - swap a habit ("Stop Guessing Keywords. Start Tracking Them.")
+7. `number` - a specific number ("25 Pin Templates Built for Phones")
+8. `save` - something worth copying ("Copy This Pinterest Setup Checklist")
+
+Rules the engine enforces (pins due from Jan 17, 2027 on):
+- No two pins in a row use the same shape. A batch uses at least 6 of the 8, and no shape on more than a quarter of the pins.
+- Never: reply bait ("comment X"), hot takes, news, "99%", "goes viral", money or time claims, personal or insider hooks.
+- Never any swear word anywhere on a pin, spelled out or hidden with symbols, numbers or spaces (f*ck, sh!t, f u c k...). This applies to every pin now.
+- The hook still has to be 6 words or fewer with no commas, and the image has to show the payoff.

@@ -4,7 +4,9 @@ check_week(week, reports, config) -> list of {"item", "level": "fail"|"warn", "m
 A week with any "fail" can't be scheduled.
 """
 import re
+import hooks  # noqa: E402
 
+HOOK_RULE_FROM = "2027-01-17"           # pins due from the next batch on must name and rotate hook shapes
 TITLE_MAX, TITLE_SEEN = 100, 40          # Pinterest: 100 allowed, ~40 seen in the feed
 DESC_MAX, DESC_SEEN = 500, 50            # ~50-60 seen before "... more"; keep the first sentence within 50
 ALT_MAX = 500
@@ -281,6 +283,37 @@ def check_week(week, reports, config):
             if g in seen and seen[g].split()[0] != who.split()[0]:
                 add(who.split()[0], "warn", f"repeats '{g}' from {seen[g]}")
             seen.setdefault(g, who)
+    # Dec 15 owner rules: hooks. No swearing anywhere (spelled out or hidden), no banned hook types,
+    # and new pins (from the Jan 2027 batch on) name a hook shape and rotate shapes.
+    pins_by_time = sorted(week.get("pins", []), key=lambda q: q.get("when", ""))
+    for p in pins_by_time:
+        if p.get("status") == "posted" or p.get("posted"):
+            continue
+        d = p.get("design", {})
+        for where, text in (("headline", d.get("head", "")), ("subline", d.get("sub", "")), ("button", d.get("cta", "")),
+                            ("title", p["title"]), ("description", p["description"]), ("alt text", p.get("alt", ""))):
+            bad = hooks.swear(str(text).replace("\n", " "))
+            if bad:
+                add(p["id"], "fail", f"{where} has a swear word ('{bad}'): never, spelled out or hidden")
+        why = hooks.banned_hook(str(d.get("head", "")).replace("\n", " "))
+        if why:
+            add(p["id"], "fail", f"headline hook not allowed: {why}")
+    new = [p for p in pins_by_time if p.get("when", "") >= HOOK_RULE_FROM and p.get("status") != "posted"]
+    for p in new:
+        if p.get("design", {}).get("hook") not in hooks.SHAPES:
+            add(p["id"], "fail", f"design.hook must name its hook shape ({', '.join(hooks.SHAPES)})")
+    for a, b in zip(new, new[1:]):
+        ha, hb = a.get("design", {}).get("hook"), b.get("design", {}).get("hook")
+        if ha and ha == hb:
+            add(b["id"], "fail", f"same hook shape '{hb}' as the pin before it ({a['id']}): rotate shapes")
+    if len(new) >= 8:
+        used = {p.get("design", {}).get("hook") for p in new} - {None}
+        if len(used) < 6:
+            add(new[0]["id"], "fail", f"batch uses only {len(used)} hook shapes: use at least 6 of the 8")
+        top = max((sum(1 for p in new if p.get("design", {}).get("hook") == s), s) for s in hooks.SHAPES)
+        if top[0] > max(3, len(new) * 0.25):
+            add(new[0]["id"], "fail", f"hook shape '{top[1]}' used {top[0]} times: no shape on more than a quarter of the batch")
+
     # same first sentence / same title twice
     firsts = [first_sentence(p["description"]).lower() for p in week.get("pins", [])]
     for p in week.get("pins", []):
