@@ -16,7 +16,8 @@ Changes only happen when John says **"study up"**, and only after he approves th
 9. Only made from code. No AI-generated images or AI metadata.
 10. Triple check every pin before it goes out: automatic checks, a human-style read, and a match check.
 11. No income or time claims, no "free tools only", no Etsy, no swear words (spelled out or hidden), "free" only on free products.
-12. Boards are filled with John's own pins, and a pin only goes on a board whose intent it matches. Main high-traffic keywords come first.
+12. Demand first (John's rule, 2026-12-15): research high-intent buying keywords (bottom of funnel) first, then build products and pins around them. Before making any new product, check that people actually search for it as something to get or buy.
+13. Boards are filled with John's own pins, and a pin only goes on a board whose intent it matches. Main high-traffic keywords come first.
 
 ## 2. Tactics and templates
 
@@ -57,4 +58,5 @@ Only people with proof (results, numbers, shipped work), not follower counts. Sc
 ## Change log
 
 - 2026-12-15: Playbook started from everything agreed so far.
+- 2026-12-15: Added core principle 12, demand first (John).
 - 2026-12-15: Added the keyword intent tactic (AskTrends lookups on John's screen; approved by John).
