@@ -24,6 +24,7 @@ Changes only happen when John says **"study up"**, and only after he approves th
 - **Clean style**: one big headline, one short subline, one big product visual (a few real lines), one padded button.
 - **Pacing**: at least 2 days between pins to the same product page, no more than 3 pins per page per week.
 - **Wording**: "keywords", never "words". Cheat sheet fill-ins are "hooks". Checklist pins say "Free Setup Checklist".
+- **Keyword intent (approved 2026-12-15)**: the Canva Pin Templates carry the buying keywords ("pinterest templates" 14,221, "pinterest template" 7,913, "pinterest pin templates" 986, "pinterest templates canva" 219, "pinterest canva templates" 144) and get a bigger share of each batch on them. The Keyword Tracker has no buying keywords on Pinterest (keyword tool 37, keyword research tool 20; keyword planner, seo tool, spreadsheet and keyword tracker all have none), so it sells through the funnel: informational SEO and keyword pins go mostly to the free Keyword Starter Sheet, which points to the tracker. Tracker pins sell the problem ("which keywords bring clicks?") and show the table. No social media planner or content calendar keywords (different product).
 - **Before each batch**: check every board in the browser and weight the batch toward thin boards, using each board's own keyword.
 
 ## 3. Experiments to test
@@ -56,3 +57,4 @@ Only people with proof (results, numbers, shipped work), not follower counts. Sc
 ## Change log
 
 - 2026-12-15: Playbook started from everything agreed so far.
+- 2026-12-15: Added the keyword intent tactic (AskTrends lookups on John's screen; approved by John).
