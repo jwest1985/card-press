@@ -19,6 +19,7 @@ import consistency  # noqa: E402
 import fresh  # noqa: E402
 import render  # noqa: E402
 import unique  # noqa: E402
+import timeline  # noqa: E402
 
 ROOT = os.path.dirname(HERE)
 e = html.escape
@@ -102,12 +103,14 @@ def main(path):
     week = json.load(open(path, encoding="utf-8"))
     cfg = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
     out = os.path.join(ROOT, "out", week["week"])
+    checks.mark_posted(week, cfg.get("timezone", "America/Toronto"))   # by the clock: overnight pins count the same as daytime ones
     reports = render.render_all({p["id"]: p["design"] for p in week["pins"]}, out)
     issues = checks.check_week(week, reports, cfg)
     issues += consistency.check(week)   # design, title, description and product must all match
     fresh_issues, prints = fresh.check(week, reports, cfg.get('same_link_gap_days', 2), cfg.get('max_pins_per_link_per_week', 3))
     issues += fresh_issues
     issues += unique.check(week, reports, prints)   # hard rule: every design 100% new
+    issues += timeline.check(week, reports, prints, cfg)   # neighbours across every batch, day and night
     with open(os.path.join(out, "review.html"), "w", encoding="utf-8") as f:
         f.write(review_page(week, reports, issues, cfg))
     with open(os.path.join(out, "report.json"), "w", encoding="utf-8") as f:

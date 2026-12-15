@@ -134,6 +134,26 @@ def ngrams(text, n=5):
 MARKERS = (b"c2pa", b"jumb", b"XML:com.adobe.xmp", b"DigitalSourceType", b"trainedAlgorithmicMedia", b"Iptc4xmp")
 
 
+def is_posted(p, tz="America/Toronto"):
+    """A pin is posted once Pinterest has it: marked posted, or its time (in the account time zone) has passed.
+    Every rule applies to every pin that isn't posted yet, whatever time of day or night it goes out."""
+    if p.get("status") == "posted" or p.get("posted"):
+        return True
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    w = p.get("when")
+    if not w:
+        return False
+    return datetime.fromisoformat(w).replace(tzinfo=ZoneInfo(tz)) <= datetime.now(ZoneInfo(tz))
+
+
+def mark_posted(week, tz="America/Toronto"):
+    for p in week.get("pins", []):
+        if is_posted(p, tz):
+            p["posted"] = True
+    return week
+
+
 def ai_markers(png):
     """Pinterest reads IPTC/XMP and C2PA metadata to label pins as AI-made. Our pins are drawn by code,
     so their files must carry no such metadata at all."""
@@ -165,7 +185,7 @@ def check_week(week, reports, config):
             add(i, "fail", f"description is {len(ds)} characters (max {DESC_MAX})")
         # Dec 14 owner rule: the description starts with the keyword and reads as natural sentences
         kw0 = (p.get("keywords") or [""])[0].lower()
-        live = p.get("status") != "posted" and not p.get("posted")   # already on Pinterest: can't be changed
+        live = not is_posted(p, config.get("timezone", "America/Toronto"))   # already on Pinterest: can't be changed
         if live and kw0 and kw0 not in ds[:DESC_SEEN].lower():
             add(i, "fail", f"description must start with its keyword '{kw0}' (within the first {DESC_SEEN} characters people see)")
         fs = first_sentence(ds)
@@ -178,11 +198,11 @@ def check_week(week, reports, config):
             add(i, "fail", f"headline is {hw} words: keep the hook short (6 words at most)")
         # Dec 15 owner rules: titles are plain keyword-first lines with no punctuation;
         # no "clear not clever" style contrast lines anywhere (doesn't read like a person wrote it)
-        if live and p.get("when", "") >= "2026-12-15 10" and re.search(r"[^A-Za-z0-9 ]", t):
+        if live and re.search(r"[^A-Za-z0-9 ]", t):
             add(i, "fail", f"title has punctuation ({''.join(sorted(set(re.findall(r'[^A-Za-z0-9 ]', t))))}): plain words only")
         if live and kw0 and not t.lower().startswith(kw0) and not t.lower().startswith("free " + kw0):
             add(i, "warn", f"title doesn't start with its main keyword '{kw0}'")
-        if live and p.get("when", "") >= "2026-12-15 10":
+        if live:
             every = " ".join([t, ds, design_text(p.get("design", {}))])
             if re.search(r"\bclever\b|\bbeats\b|clear,? not|, not (?:a |your |the )", every, re.I):
                 add(i, "fail", "uses a 'clear not clever' style contrast line: say it plainly")
@@ -248,7 +268,7 @@ def check_week(week, reports, config):
             add(i, "fail", f"@handle is {r['handle_gap']}px from the circle (needs 10px+)")
         for fg, bg, what in colour_pairs(p["design"]):
             c = contrast(fg, bg)
-            if what in ("headline", "subline") and c < 7.0 and p.get("status") != "posted" and not p.get("posted"):   # owner rule Dec 14: no low-contrast text
+            if what in ("headline", "subline") and c < 7.0 and not is_posted(p, config.get("timezone", "America/Toronto")):   # owner rule Dec 14: no low-contrast text
                 add(i, "fail", f"{what} contrast {c:.1f}:1 blends into the background (needs 7:1 or more)")
             elif c < 3.0:
                 add(i, "fail", f"{what} contrast {c:.1f}:1 is too low to read in the feed")
@@ -287,7 +307,7 @@ def check_week(week, reports, config):
     # and new pins (from the Jan 2027 batch on) name a hook shape and rotate shapes.
     pins_by_time = sorted(week.get("pins", []), key=lambda q: q.get("when", ""))
     for p in pins_by_time:
-        if p.get("status") == "posted" or p.get("posted"):
+        if is_posted(p, config.get("timezone", "America/Toronto")):
             continue
         d = p.get("design", {})
         for where, text in (("headline", d.get("head", "")), ("subline", d.get("sub", "")), ("button", d.get("cta", "")),
@@ -298,7 +318,7 @@ def check_week(week, reports, config):
         why = hooks.banned_hook(str(d.get("head", "")).replace("\n", " "))
         if why:
             add(p["id"], "fail", f"headline hook not allowed: {why}")
-    new = [p for p in pins_by_time if p.get("when", "") >= HOOK_RULE_FROM and p.get("status") != "posted"]
+    new = [p for p in pins_by_time if p.get("when", "") >= HOOK_RULE_FROM and not is_posted(p, config.get("timezone", "America/Toronto"))]
     for p in new:
         if p.get("design", {}).get("hook") not in hooks.SHAPES:
             add(p["id"], "fail", f"design.hook must name its hook shape ({', '.join(hooks.SHAPES)})")

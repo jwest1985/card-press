@@ -2,7 +2,8 @@ name: Morning check
 
 on:
   schedule:
-    - cron: "3 12 * * *"   # about 7 AM Toronto time (winter); a missed run is harmless
+    - cron: "3 12 * * *"   # about 7 AM Toronto time (winter): checks everything due in the next 36 hours
+    - cron: "7 23 * * *"   # about 6 PM Toronto time: checks again right before the evening and overnight pins
   workflow_dispatch:       # run it by hand from the Actions tab
     inputs:
       test:
@@ -22,7 +23,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check every pin image and product link still loads
+      - name: Check every pin image, product link and rule for pins due in the next 36 hours
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           TEST_ALERT: ${{ inputs.test }}

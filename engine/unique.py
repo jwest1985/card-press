@@ -92,6 +92,12 @@ def _current_versions():
 _CURRENT = _current_versions()
 
 
+def close(a, b, hours=12):
+    """Two pin times within `hours` of each other: an 11 pm pin and a 7 am pin are neighbours in the feed."""
+    from datetime import datetime
+    return abs((datetime.fromisoformat(a) - datetime.fromisoformat(b)).total_seconds()) <= hours * 3600
+
+
 def key(entry):
     return (entry["week"], entry["id"], entry.get("v", 1))
 
@@ -121,7 +127,7 @@ def check(week, reports, prints):
     def near(a, b):   # two pins of this week next to each other, or on the same day
         if a["week"] != week["week"] or b["week"] != week["week"] or not when.get(a["id"]) or not when.get(b["id"]):
             return False
-        return abs(order.index(a["id"]) - order.index(b["id"])) == 1 or when[a["id"]][:10] == when[b["id"]][:10]
+        return abs(order.index(a["id"]) - order.index(b["id"])) == 1 or close(when[a["id"]], when[b["id"]])
 
     for m in mine:
         current_v = dict(_CURRENT)
@@ -162,7 +168,7 @@ def check(week, reports, prints):
     allp.sort(key=lambda x: when[x["id"]])
     for i, x in enumerate(allp):
         for y in allp[i + 1:]:
-            same_day = when[x["id"]][:10] == when[y["id"]][:10]
+            same_day = close(when[x["id"]], when[y["id"]])   # within 12 hours counts, even across midnight
             if (y is allp[i + 1] or same_day) and sum(abs(a - b) for a, b in zip(x["corner"], y["corner"])) < BG_SAME:
                 for z in (x, y):
                     if any(z is mm for mm in mine):

@@ -113,3 +113,9 @@ Rules the engine enforces (pins due from Jan 17, 2027 on):
 - Never: reply bait ("comment X"), hot takes, news, "99%", "goes viral", money or time claims, personal or insider hooks.
 - Never any swear word anywhere on a pin, spelled out or hidden with symbols, numbers or spaces (f*ck, sh!t, f u c k...). This applies to every pin now.
 - The hook still has to be 6 words or fewer with no commas, and the image has to show the payoff.
+
+## Every pin, day or night (Dec 15, 2026)
+- A pin counts as posted only once its time has passed in Toronto time. Every rule applies to every pin that hasn't posted yet, whatever hour it goes out.
+- Pins within 12 hours of each other count as the same day, even across midnight (an 11 pm pin and a 7 am pin are neighbours).
+- timeline.py lines up every approved batch by real time, so pins from different batches that post next to each other are compared too (layout, background colour, look, product link, hook shape).
+- The GitHub check runs twice a day (about 7 AM and 6 PM) and re-runs every text rule on every pin due in the next 36 hours, plus the image and link checks. Anything broken goes to your phone.

@@ -7,9 +7,38 @@ import json
 import os
 import urllib.error
 import urllib.request
-from datetime import date, timedelta
+import sys
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import checks  # noqa: E402
+import consistency  # noqa: E402
+AHEAD_HOURS = 36   # every pin posting before tomorrow evening, overnight ones included
+
+
+def rule_failures():
+    """Run every text rule again on every pin due in the next AHEAD_HOURS (titles, descriptions, hooks,
+    swear words, keywords, free vs paid...). Nothing here depends on the hour a pin posts."""
+    cfg = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
+    tz = ZoneInfo(cfg.get("timezone", "America/Toronto"))
+    now = datetime.now(tz)
+    bad = []
+    for path in sorted(glob.glob(os.path.join(ROOT, "weeks", "20*.json"))):
+        week = json.load(open(path, encoding="utf-8"))
+        if not week.get("approved"):
+            continue
+        soon = {p["id"] for p in week.get("pins", []) if p.get("when") and
+                now <= datetime.fromisoformat(p["when"]).replace(tzinfo=tz) <= now + timedelta(hours=AHEAD_HOURS)}
+        if not soon:
+            continue
+        issues = checks.check_week(week, {p["id"]: {} for p in week["pins"]}, cfg) + consistency.check(week)
+        for i in issues:
+            if i["level"] == "fail" and i["item"] in soon and i["msg"] != "not drawn yet":   # images were measured at build time
+                bad.append(f"{week['week']} {i['item']}: {i['msg']}")
+        print(f"{week['week']}: re-checked {len(soon)} pin(s) due in the next {AHEAD_HOURS} hours")
+    return bad
 
 
 def status(url):
@@ -48,6 +77,9 @@ def main():
                 urls[p["image_url"]] = f"{week['week']} {p['id']} image"
             urls.setdefault(p["link"], f"product page ({week['week']} {p['id']})")
     broken = [what for url, what in urls.items() if not loads(url)]
+    for r in rule_failures():
+        print("RULE:", r)
+        broken.append("Rule broken: " + r)
     print(f"checked {len(urls)} links, {len(broken)} broken")
     for b in broken:
         print("BROKEN:", b)
@@ -63,7 +95,7 @@ def main():
     if broken and topic:
         body = "\n".join(broken[:12])
         req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body.encode(), method="POST",
-                                     headers={"Title": f"{len(broken)} pin link(s) broken", "Tags": "warning",
+                                     headers={"Title": f"{len(broken)} pin problem(s) to fix before they post", "Tags": "warning",
                                               "Click": "https://publish.buffer.com"})
         urllib.request.urlopen(req, timeout=15).read()
 

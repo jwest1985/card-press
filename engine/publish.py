@@ -14,6 +14,7 @@ import sys
 import tempfile
 
 sys.path.insert(0, HERE if 'HERE' in dir() else os.path.dirname(os.path.abspath(__file__)))
+import checks  # noqa: E402
 import fresh
 import unique  # noqa: E402
 
@@ -49,7 +50,7 @@ def main(path):
     #   match = picture, headline, subline, title, description, alt text and product page all say the same thing
     missing = []
     for q in week["pins"]:
-        if q.get("status") == "posted" or q.get("posted"):
+        if checks.is_posted(q):   # by the clock in Toronto time: overnight pins are checked like any other
             continue
         c, v = q.get("checks", {}), q.get("v", 1)
         gaps = [k for k in ("auto", "read", "match") if c.get(k) != v]
