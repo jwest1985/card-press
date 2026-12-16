@@ -102,7 +102,7 @@ def _plain_text(d):
         elif isinstance(v, (list, tuple)):
             for x in v:
                 walk(x)
-    walk({k: v for k, v in d.items() if k not in ("style", "bg", "ink", "accent", "font", "align", "hook")})
+    walk([d.get(k, "") for k in ("head", "sub", "cta", "kicker", "label", "badge")])   # the pin's own words, not the product picture
     return " ".join(t for t in out if not t.startswith("#")).replace("\n", " ")
 
 
