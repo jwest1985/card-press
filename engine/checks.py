@@ -90,11 +90,30 @@ def colour_pairs(d):
     return []
 
 
+def _plain_text(d):
+    """Every piece of words in a design, without drawing it (used where the product images aren't available)."""
+    out = []
+    def walk(v):
+        if isinstance(v, str):
+            out.append(v)
+        elif isinstance(v, dict):
+            for x in v.values():
+                walk(x)
+        elif isinstance(v, (list, tuple)):
+            for x in v:
+                walk(x)
+    walk({k: v for k, v in d.items() if k not in ("style", "bg", "ink", "accent", "font", "align", "hook")})
+    return " ".join(t for t in out if not t.startswith("#")).replace("\n", " ")
+
+
 def design_text(d):
     s = d["style"]
     import layouts2
     if s in layouts2.LAYOUTS:
-        return layouts2.LAYOUTS[s](d)[3]
+        try:
+            return layouts2.LAYOUTS[s](d)[3]
+        except (FileNotFoundError, OSError):
+            return _plain_text(d)   # e.g. on GitHub, where the paid product images are deliberately not stored
     if s == "bold":
         return " ".join(t for t, _ in d["lines"]) + " " + d.get("button", "")
     if s == "hook":
